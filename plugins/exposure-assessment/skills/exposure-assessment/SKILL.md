@@ -24,6 +24,7 @@ Paths below are relative to this skill's folder.
 - `references/seg-and-sampling.md`: forming SEGs, how many workers and days, working with the lab, sample types, volume and detection limits, measurement error, blanks and labeling, non-detects. Read for Steps 2 and 4.
 - `references/interpretation.md`: lognormal statistics, exposure categories, decision logic, TWA, STEL and ceiling, extended shifts, mixtures, skin notations. Read for Step 5.
 - `references/biological-monitoring.md`: when biological monitoring helps, timing, interpretation, privacy. Read for Step 6.
+- `references/acoem-work-relatedness.md`: summary of ACOEM guidance on exposure evidence for causation opinions (ranking of exposure data, timing of measurements, clusters). Read when results will support a work-relatedness, IME or compensation opinion, and in Step 7 to state the evidence quality.
 - `scripts/exposure_stats.py`: the arithmetic. Standard library only. Run it instead of calculating by hand. Subcommands: `stats`, `twa`, `mixture`, `adjust`, `sampsize`, `minvol`, `sae`, `convert`. Quote non-detects in the shell, for example `"<0.05"`.
 - `assets/limits-notes-template.md`: where the user records limits from their own references. Keep the filled copy local.
 - `assets/exposure-summary-template.md`: the write-up shape.
@@ -85,7 +86,7 @@ Read `references/biological-monitoring.md` first. Biological monitoring compleme
 
 ## Step 7: Document and set reassessment
 
-Fill `assets/exposure-summary-template.md`: purpose, SEGs, limits table, sampling summary, results table, statistics, category and decision, controls, recommendations, reassessment triggers (process change, new agent, complaint or symptoms, new limit, control failure, results near the limit), and who was notified. Put assumptions and limitations in the report itself.
+Fill `assets/exposure-summary-template.md`: purpose, SEGs, limits table, sampling summary, results table, statistics, category and decision, controls, recommendations, reassessment triggers (process change, new agent, complaint or symptoms, new limit, control failure, results near the limit), and who was notified. Put assumptions and limitations in the report itself. If the assessment will support a clinician's causation or work-relatedness opinion, read `references/acoem-work-relatedness.md` and add the exposure-data level, whether the measurements match the period when the disease developed, and known gaps. Leave the causation conclusion to the clinician.
 
 ## Handoffs
 
@@ -94,6 +95,7 @@ Fill `assets/exposure-summary-template.md`: purpose, SEGs, limits table, samplin
 - `rca`: when a result or an exceedance needs a cause analysis.
 - `command-risk-brief`: when leaders need a decision brief on a significant exposure.
 - `field-epi-investigation`: when the exposure question is tied to a cluster of illness.
+- `oem-clinical-evaluation`: when the exposure evidence feeds a causation opinion, IME or fitness-for-duty evaluation of an individual worker.
 
 ## Output style
 

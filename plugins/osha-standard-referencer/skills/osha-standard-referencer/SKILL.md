@@ -139,7 +139,9 @@ If no MRP exists under the applicable standard, state this explicitly so the cli
 
 ## Step 6 — Clinical Translation
 
-Translate the regulatory findings into practical OEM guidance for the specific exam type at hand. Identify which exam type applies (or ask if ambiguous):
+Translate the regulatory findings into practical OEM guidance for the specific exam type at hand. Identify which exam type applies (or ask if ambiguous).
+
+For pre-placement, surveillance, FFD and return-to-work exams, also read `references/acoem-exams-and-ffd.md` (a summary of ACOEM practice guidance). Regulatory requirements always come first; use ACOEM for clinical practice where the standard is silent: keeping pre-placement exams job-related, whether surveillance is worthwhile, framing restrictions by capacity and risk rather than tolerance, modified duty and return-to-work goals, and treating an exam-driven causation question as provisional.
 
 ### Pre-Placement Exam
 - What baseline measures are required before exposure begins?
@@ -156,6 +158,7 @@ Translate the regulatory findings into practical OEM guidance for the specific e
 - Does the standard specify FFD criteria, or is this a clinical judgment call?
 - If military-specific: note intersection with AR 40-501 (Standards of Medical Fitness) or relevant MOS-specific requirements
 - What documentation is required for the record and for the commander/employer?
+- Write restrictions in terms of capacity, limitation, risk and restriction; tolerance is not a medical determination (ACOEM). Set function-based return-to-work goals and consider modified duty early.
 
 ### Respirator Medical Evaluation (if applicable under 1910.134)
 - PLHCP-completed questionnaire review is the minimum; exam is required only if PLHCP determines it necessary or employer requires it
@@ -208,7 +211,7 @@ ALWAYS produce a reference block using this exact template:
 
 ## Related skills
 
-If the user is deciding how to sample, how to group workers, or whether measured results are acceptable against a limit, hand off to the `exposure-assessment` skill if it is available; this skill supplies the standard, limit and surveillance trigger, and that one handles the sampling and interpretation. The `ih-site-visit` skill covers the walk-through and survey report.
+If the user is deciding how to sample, how to group workers, or whether measured results are acceptable against a limit, hand off to the `exposure-assessment` skill if it is available; this skill supplies the standard, limit and surveillance trigger, and that one handles the sampling and interpretation. The `ih-site-visit` skill covers the walk-through and survey report. For a full causation opinion, IME, fitness-for-duty or return-to-work evaluation of an individual worker, hand off to `oem-clinical-evaluation` if it is available.
 
 ---
 

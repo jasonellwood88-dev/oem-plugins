@@ -111,6 +111,10 @@ ERGONOMIC HAZARDS
 - Awkward postures (overhead, bent/twisted back, sustained grip)?
 - Vibrating tools?
 - Any reported MSDs, strains, or cumulative trauma complaints in this area?
+- Display/visual work, lighting and glare at workstations?
+- Psychosocial/work organization: monotony, low worker control, workload, supervisor or coworker conflict?
+(For body-region ergonomic prompts and ACOEM's general lifting, push/pull and lighting guidance, see
+`references/acoem-prevention-ergonomics.md`.)
 
 SAFETY HAZARDS (document even when outside IH scope — flag for safety office)
 - Confined spaces?
@@ -201,6 +205,9 @@ the report. The final deliverable is a **.docx** Word document.
 2. Read `references/rac-tables.md` for correct RAC calculation procedures
 3. If any OELs were not retrieved during the survey, use web search now to fill gaps
 4. Review the NIOSH hierarchy gap flags captured during Survey Mode
+5. If ergonomic, visual or psychosocial hazards were found, or the survey was triggered by a case or cluster,
+   read `references/acoem-prevention-ergonomics.md` and frame recommendations at the primary, secondary and
+   tertiary levels. Give no PPE credit for musculoskeletal hazards, and do not recommend back belts.
 
 **Report sections to generate (see `references/report-template.md` for full template):**
 1. Facility and Unit Identification

@@ -1,0 +1,6 @@
+{
+  "name": "oem-clinical-evaluation",
+  "version": "0.1.0",
+  "description": "Occupational medicine evaluation of one worker: causation (work-relatedness) opinions, IMEs and consultations, fitness for duty, return to work and work disability management, built on summaries of ACOEM practice guidelines.",
+  "author": { "name": "jasonellwood88-dev" }
+}
