@@ -228,9 +228,11 @@ DOEHRS-IH, DRSi, AFRME (Armed Forces Reportable Medical Events), HPCON (DoDI 620
 
 1. **Decided 30 Dec 2026: both.** Afloat adds new content (OPNAVINST 5100.19, shipboard heat stress, confined/enclosed spaces, ship survey format). Recommendation: both, with the skill asking which.
 2. **Include USMC?** Navy medicine supports Marines; adding MCO references is small extra work. So far only MCO 5100.29C Vol 9 (mishap reporting) is in.
-3. **Source documents in field-epi-investigation:** leave the Army toolkit copies intact and add a Navy contacts note (recommended), or edit them?
+3. **Decided 30 Dec 2026: left intact, annotated.** The toolkit sheets stay as published and carry a marked "Navy note" wherever they name something Army-specific, chiefly the ADRSi reporting link. Editing a transcription of a published source would have broken its fidelity for no gain.
 4. **Names:** rename the changed plugins (e.g. `osha-standard-referencer-navy`) so they can be installed alongside the Army versions. Recommendation: rename only the four that change.
-5. **Memo template:** do you have a SECNAV M-5216.5 Word template (letter or memo) from your command? If not, I'll build one.
+5. **Memo template — now the one blocker.** SECNAV M-5216.5 could not be fetched (403 from marines.mil and usmcu.edu, block page from secnav.navy.mil), so the naval letter's page geometry is unverified and `build_letter.py` is unwritten. Two things would finish it: the current SECNAV M-5216.5, and a command letter `.dotx` to carry the styles and letterhead. Without a template one can be built, but not without the manual.
+
+6. **Still to do regardless:** the plugin renames (decision 4), and a pass over the root README and marketplace descriptions once the names settle.
 
 ---
 
