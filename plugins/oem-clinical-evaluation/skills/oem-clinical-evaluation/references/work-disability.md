@@ -62,6 +62,8 @@ Other fitness-for-duty points (Prevention and IME guidelines):
 
 ## 6. Function-based goals
 
+The *Initial Approaches to Treatment* guideline (2025) uses the same goals; see `initial-treatment.md` for early care and `initial-visit.md` section 7 for how weak the evidence behind specific limits is.
+
 Primary:
 - Return to work from not working.
 - Return to full duty from modified duty.

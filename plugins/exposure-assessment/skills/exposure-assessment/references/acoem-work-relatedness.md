@@ -34,7 +34,7 @@ How this maps to this skill:
 - Measure **during the period that matters**, close in time to when the disease developed. If only current measurements exist, document why conditions are believed to be unchanged (same process, controls, materials and schedule). Otherwise flag the result as weak evidence for past exposure.
 - Sample at times that reflect real worksite conditions, not a cleaned-up day.
 - Gather supporting records: job and position history with dates, video of the tasks, work sampling, dosimetry, prior air monitoring and SDS health-effect summaries. Statements from coworkers and supervisors can confirm or contradict the worker's account.
-- For musculoskeletal questions, the needed "exposure data" is a quantified description of the physical demands: force, repetition, posture, vibration, cold and duration. Time studies or work sampling, and a recognized tool such as the Revised NIOSH Lifting Equation or the ACGIH TLV for Hand Activity, can supply it. An ergonomist or IH usually has to collect it.
+- For musculoskeletal questions, the needed "exposure data" is a quantified description of the physical demands: force, repetition, posture, vibration, cold and duration. Time studies or work sampling, and a recognized tool such as the Revised NIOSH Lifting Equation the ACGIH TLV for Hand Activity or the Strain Index (distal upper extremity), can supply it. Capture **force** carefully: ACOEM's *General Approach to Initial Assessment and Documentation* (2016) considers it the main occupational risk factor for both the arm and the low back. An ergonomist or IH usually has to collect it.
 
 ## 4. Checking an exposure against the literature
 

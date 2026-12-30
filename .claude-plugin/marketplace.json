@@ -55,7 +55,7 @@
     {
       "name": "oem-clinical-evaluation",
       "source": "./plugins/oem-clinical-evaluation",
-      "description": "Causation (work-relatedness) opinions, IMEs and consultations, fitness for duty, return to work and work disability management, built on summaries of ACOEM practice guidelines."
+      "description": "First injury visits, causation (work-relatedness) opinions, IMEs and consultations, fitness for duty, return to work and work disability management, built on summaries of ACOEM practice guidelines."
     }
   ]
 }

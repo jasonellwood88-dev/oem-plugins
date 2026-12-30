@@ -42,6 +42,8 @@ Paraphrased summary of the ACOEM Practice Guideline *Work-Relatedness* (effectiv
 
 Goals of the initial assessment: a diagnosis based on specific criteria; a list of possible workplace causes; awareness of how a compensation setting may affect the information; and a list of other likely causes.
 
+For criteria specific to hearing loss, asthma, dermatitis and abnormal liver tests, see `condition-criteria.md`.
+
 ## 5. The six-step method (adapted by ACOEM from NIOSH)
 
 1. **Evidence of disease.** What is the diagnosis, and how certain is it? Does it meet an accepted case definition?

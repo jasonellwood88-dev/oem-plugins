@@ -13,7 +13,7 @@ Ten Claude Code plugins shared for feedback.
 | `rca` | Guided root cause analysis with a toolkit of methods. |
 | `hseep-exercise-cycle` | HSEEP exercise coach: plan, run, evaluate and follow up on tabletop, drill and full-scale exercises. |
 | `humanitarian-response` | Humanitarian assessment, planning and sitreps using Sphere, cluster and UNHCR frameworks. |
-| `oem-clinical-evaluation` | Causation opinions, IMEs, fitness for duty, return to work and work disability management, from summaries of ACOEM practice guidelines. |
+| `oem-clinical-evaluation` | First injury visits, causation opinions, IMEs, fitness for duty, return to work and work disability management, from summaries of ACOEM practice guidelines. |
 
 ## Install
 

@@ -1,28 +1,29 @@
 ---
 name: oem-clinical-evaluation
 description: >
-  Structure an occupational medicine clinical evaluation of one worker: a work-relatedness (causation)
-  opinion, an independent medical examination (IME) or consultation report, a fitness-for-duty or
-  return-to-work determination, and work disability prevention and management. Covers medical vs legal
-  causation, apportionment, aggravation vs recurrence, maximum medical improvement (MMI), impairment and
-  work capacity, restrictions, prognosis, treatment appropriateness, and atypical presentations
-  (symptom amplification, somatization, malingering). Built on summaries of ACOEM practice guidelines.
-  Trigger on "is this work-related," "causation opinion," "IME," "independent medical exam," "MMI,"
-  "impairment rating," "apportionment," "aggravation," "fitness for duty," "return to work," "work
-  restrictions," "modified duty," "light duty," "delayed recovery," "work disability," "symptom
-  magnification," "malingering," "Waddell," "workers' comp," or a request to write up an examinee or
-  claimant. Not for workplace surveys (ih-site-visit), sampling (exposure-assessment), or finding the
-  OSHA standard and surveillance requirements for a hazard (osha-standard-referencer).
+  Structure an occupational medicine evaluation of one worker: a first injury or illness visit (history,
+  red flags, diagnosis wording, initial treatment, work status), a work-relatedness (causation) opinion, an
+  independent medical examination (IME) or consultation, fitness for duty, return to work, and work
+  disability prevention. Built on summaries of ACOEM practice guidelines. Trigger on "new work injury,"
+  "first visit," "is this work-related," "causation opinion," "IME," "MMI," "impairment rating,"
+  "apportionment," "aggravation," "fitness for duty," "return to work," "work restrictions," "modified
+  duty," "light duty," "delayed recovery," "symptom magnification," "malingering," "Waddell," "workers'
+  comp," occupational asthma, dermatitis or hearing loss in one worker, or a request to write up an
+  examinee or claimant. Not for workplace surveys (ih-site-visit), sampling (exposure-assessment), or
+  finding the OSHA standard and surveillance requirements for a hazard (osha-standard-referencer).
 ---
 
 # OEM Clinical Evaluation
 
-Helps an occupational medicine physician reason through and document an evaluation of **one worker**: whether a condition is work-related, what an IME should answer, whether the worker can do the job, and how to keep them at or get them back to work. It is a drafting and reasoning aid. The examining physician forms and signs every opinion.
+Helps an occupational medicine physician reason through and document an evaluation of **one worker**: what to ask, examine and start at the first visit, whether a condition is work-related, what an IME should answer, whether the worker can do the job, and how to keep them at or get them back to work. It is a drafting and reasoning aid. The examining physician forms and signs every opinion.
 
 The method follows ACOEM practice guidelines, summarized in this skill's reference files in our own words. The guidelines themselves, and the law of the controlling jurisdiction, govern. Paths below are relative to this skill's folder.
 
 ## Files in this skill
 
+- `references/initial-visit.md`: the first injury or illness visit: red flags, diagnostic labels, symptom, job and exposure history, early disability risk, exam, work limits, what the employer gets, recordability, minimum note content. Read for any new injury or illness.
+- `references/condition-criteria.md`: history and work-relatedness criteria for hearing loss, asthma, contact dermatitis, abnormal liver tests, hernia, cardiovascular, stress-related and eye complaints. Read when one of these is in question, at a first visit or in a causation opinion.
+- `references/initial-treatment.md`: urgent referrals, setting expectations, activity, medication principles, therapy in short blocks, stalled recovery, telehealth and home health. Read for early treatment, or to judge whether early care was appropriate.
 - `references/causation-method.md`: medical vs legal causation, general vs specific causation, combined vs competing causes, provisional vs definitive analysis, the six-step work-relatedness method, weighing the epidemiology, aggravation vs recurrence. Read for any causation or apportionment question.
 - `references/ime-practice.md`: consultation vs IME, independence and dual agency, qualifications, history, exam and record-review checklists, video surveillance, required report elements, MMI, impairment, apportionment, prognosis. Read for any IME or consultation.
 - `references/atypical-presentations.md`: coherence analysis (the "seven C's"), the gradient from medical disorder to malingering, symptom amplification, somatization, malingering indicators, response-bias testing. Read when the presentation is atypical, inconsistent or out of proportion.
@@ -44,11 +45,25 @@ The method follows ACOEM practice guidelines, summarized in this skill's referen
 
 Settle these before any analysis. Infer what you can and ask only for the rest.
 
-- **Type of evaluation**: causation opinion; IME; consultation; fitness-for-duty; return-to-work or work restrictions; delayed-recovery review; MMI or impairment; or a combination.
+- **Type of evaluation**: first visit for a new injury or illness; causation opinion; IME; consultation; fitness-for-duty; return-to-work or work restrictions; delayed-recovery review; MMI or impairment; or a combination.
 - **The examiner's role**: treating physician, consultant, or independent examiner. If the user is treating *and* asked to give an independent opinion (dual agency), flag the conflict and suggest an independent examiner. See `references/ime-practice.md`.
 - **Requester and the exact questions** to be answered. An IME answers the referral questions; list them verbatim and number them.
 - **Jurisdiction and system**: state workers' compensation, federal civilian (FECA), longshore or maritime (Jones Act), railroad (FELA), military (line-of-duty, limited duty, medical board), disability insurance, or employer fitness-for-duty program. Each has its own causation standard, MMI definition and rating method.
 - **Population**: civilian employee (ADA and EEOC rules apply to medical inquiries and restrictions) or uniformed service member (service fitness standards apply; use the service overlay in `osha-standard-referencer` if installed).
+
+## First-visit path (new injury or illness)
+
+For a treating clinician seeing a new case, use this shorter path in place of Steps 1-5. It needs no referral questions, and only the jurisdiction facts that affect reporting.
+
+1. **Safety first.** Check red flags and urgent surgical or eye conditions (`references/initial-visit.md` section 1, `references/initial-treatment.md` section 1). If any is present or cannot be excluded, say so at the top and stop there until it is dealt with.
+2. **History and exam** from `references/initial-visit.md`, plus `references/condition-criteria.md` where it applies. Ask only for what is missing and would change the plan.
+3. **Diagnosis** as precise as the findings allow, otherwise descriptive, with no cause built into the label.
+4. **Work-relatedness: provisional.** Say what supports it and what would settle it. Move to the full causation method only if asked or if the case is disputed.
+5. **Treatment options** from `references/initial-treatment.md`, for the clinician to choose from. No doses. Point to the ACOEM body-part guideline that governs.
+6. **Work status**: specific, time-limited limits with a review date; modified duty before time off.
+7. **Output**: a draft note (section 10 of `references/initial-visit.md`) and, separately, an employer work-status statement without diagnosis or findings unless the user confirms they may be released.
+
+If recovery stalls, go to `references/work-disability.md`. If a formal opinion is requested, return to Step 0.
 
 ## Step 1: Gather the record
 
@@ -60,10 +75,10 @@ Draft or review the history and exam against `references/ime-practice.md`: mecha
 
 ## Step 3: Analyze
 
-- **Diagnosis first.** Confirm it against accepted case criteria, or say what testing is needed. Address alternative diagnoses.
+- **Diagnosis first.** Confirm it against accepted case criteria, or say what testing is needed. Address alternative diagnoses. Replace labels that assume a cause ("cumulative trauma," "overuse") with a descriptive or specific diagnosis, quoting the record where it uses them.
 - **Coherence.** Apply continuity, consistency, congruence, compliance, causation, comorbidity and culture. If the picture is atypical, work through `references/atypical-presentations.md`.
-- **Causation** (if asked). Run the six steps in `references/causation-method.md` and fill `assets/causation-worksheet.md`. Decide whether causation is direct, combined (several contributing factors) or competing (a non-work factor alone better explains it), and whether the condition is new, a recurrence or an aggravation.
-- **Treatment.** Compare the care received with evidence-based guidance. Note deviations, and whether the record justifies them.
+- **Causation** (if asked). Run the six steps in `references/causation-method.md` and fill `assets/causation-worksheet.md`. Decide whether causation is direct, combined (several contributing factors) or competing (a non-work factor alone better explains it), and whether the condition is new, a recurrence or an aggravation. For hearing loss, asthma, dermatitis or abnormal liver tests, also use `references/condition-criteria.md`.
+- **Treatment.** Compare the care received with evidence-based guidance (`references/initial-treatment.md` for early care; the condition-specific guideline governs). Note deviations, and whether the record justifies them.
 - **Function and work.** Compare capacity with the job's essential functions. Frame restrictions per `references/work-disability.md`.
 
 ## Step 4: Opinions
@@ -79,7 +94,7 @@ Use `assets/evaluation-report-template.md`. Plain language: lawyers, adjusters, 
 ## Handoffs
 
 - `exposure-assessment`: quantifying the worker's exposure and rating the quality of exposure evidence for a causation opinion.
-- `osha-standard-referencer`: the OSHA standard, exposure limits, surveillance and medical removal rules behind an exam, and the service overlay for uniformed members.
+- `osha-standard-referencer`: the OSHA standard, exposure limits, surveillance and medical removal rules behind an exam, OSHA recordability, and the service overlay for uniformed members.
 - `ih-site-visit`: a worksite visit to see the job and its demands.
 - `field-epi-investigation`: when several similar cases suggest a cluster.
 - `rca`: when the injury needs a root cause analysis to prevent the next one.

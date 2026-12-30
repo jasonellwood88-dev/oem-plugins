@@ -1,7 +1,7 @@
 ---
 name: osha-standard-referencer
 description: >
-  Use this skill for any query involving OSHA standards, occupational exposure limits, regulatory requirements, or medical surveillance in an OEM clinical context. Trigger when the user names a chemical, hazard, or job task and asks what standard applies, what the PEL/REL/TLV is, what medical surveillance is required, or what CFR citation governs it. Also trigger when the user describes a clinical OEM encounter (pre-placement, medical surveillance, fitness-for-duty) and asks what regulatory framework applies. Trigger on phrases like "what does OSHA say about X," "what's the limit for X," "what surveillance is required for X," "does an Army overlay apply," or "what standard covers this job task." Use even when the user only partially specifies the hazard or scenario — the workflow is designed to disambiguate. This skill lives inside an OEM residency Project and assumes familiarity with standard OEM frameworks and regulatory terminology.
+  Use this skill for any query involving OSHA standards, occupational exposure limits, regulatory requirements, or medical surveillance in an OEM clinical context. Trigger when the user names a chemical, hazard, or job task and asks what standard applies, what the PEL/REL/TLV is, what medical surveillance is required, or what CFR citation governs it. Also trigger when the user describes a clinical OEM encounter (pre-placement, medical surveillance, fitness-for-duty) and asks what regulatory framework applies. Trigger on phrases like "what does OSHA say about X," "what's the limit for X," "what surveillance is required for X," "does an Army overlay apply," "is this OSHA recordable," or "what standard covers this job task." Use even when the user only partially specifies the hazard or scenario — the workflow is designed to disambiguate. This skill lives inside an OEM residency Project and assumes familiarity with standard OEM frameworks and regulatory terminology.
 ---
 
 # OSHA Standard Referencer
@@ -120,7 +120,7 @@ Be specific. For each standard, list:
 Most substance-specific standards require a written opinion to the employer. Note:
 - What information the physician must provide
 - What must be kept confidential (diagnosis, test results — typically not disclosed to employer)
-- Recordkeeping requirements (OSHA 300 log, 29 CFR 1910.1020 employee medical records)
+- Recordkeeping requirements (OSHA 300 log, 29 CFR 1910.1020 employee medical records). For whether a case is recordable, first aid vs medical treatment, work limits or hearing loss, read `references/recordability-1904.md`
 
 ---
 

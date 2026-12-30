@@ -122,7 +122,7 @@ Note: record both the OSHA and ACGIH values and flag the more stringent one.
 office), lighting. Rarely chemical or biological hazards unless adjacent to Priority 1 areas.
 
 Note: Still prompt all five categories — even in office settings, biological (sick building, mold) and
-ergonomic (cumulative trauma) are the two most commonly missed.
+ergonomic (musculoskeletal) are the two most commonly missed.
 
 ---
 

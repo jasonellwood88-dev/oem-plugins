@@ -88,7 +88,10 @@ systematically undercaptured in IH surveys; skipping them is a documentation and
 CHEMICAL HAZARDS
 - Chemicals, solvents, fuels, lubricants, cleaning agents, coatings, adhesives present?
 - SDS/MSDS available? Chemical inventory up to date?
-- Any visible emissions, odors, discoloration, residue?
+- Any visible emissions, odors, discoloration, residue? (Visible dust, mist or smoke suggests poor ventilation;
+  no odor does not mean no exposure.)
+- Two-part paints, coatings or foams (possible asthma-causing isocyanates)?
+- Grinding, blasting, heating or enclosed-space work that raises exposure?
 - Routes of exposure (inhalation, skin, ingestion)?
 
 PHYSICAL HAZARDS
@@ -110,7 +113,8 @@ ERGONOMIC HAZARDS
 - Forceful exertion or heavy lifting (>35 lbs)?
 - Awkward postures (overhead, bent/twisted back, sustained grip)?
 - Vibrating tools?
-- Any reported MSDs, strains, or cumulative trauma complaints in this area?
+- Any reported MSDs or strains in this area? Which body part, and which task? (Record the body part, not a label
+  such as "cumulative trauma" that assumes the cause.)
 - Display/visual work, lighting and glare at workstations?
 - Psychosocial/work organization: monotony, low worker control, workload, supervisor or coworker conflict?
 (For body-region ergonomic prompts and ACOEM's general lifting, push/pull and lighting guidance, see
@@ -158,7 +162,8 @@ For each identified hazard, document:
 - Elimination or substitution measures in place?
 - Engineering controls (LEV, enclosures, barriers, interlocks)?
 - Administrative controls (rotation, time limits, scheduling, SOPs)?
-- PPE in use (type, condition, fit-tested where required)?
+- PPE in use (type, condition, fit-tested where required)? Suited to the hazard? Respirator cartridge
+  change schedule, and is it followed?
 - HAZCOM program in place (SDS access, labeling, training)?
 - Medical surveillance enrolled for exposed workers?
 ```
