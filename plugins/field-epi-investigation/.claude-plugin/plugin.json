@@ -1,6 +1,6 @@
 {
   "name": "field-epi-investigation",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "CDC-style 10-step field epidemiology outbreak investigation, with the Navy and Marine Corps reporting path (NDRSi, NEPMU) and the Armed Forces Reportable Medical Events list.",
   "author": {
     "name": "A-Napodano"
