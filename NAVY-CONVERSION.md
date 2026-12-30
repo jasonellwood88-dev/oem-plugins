@@ -1,6 +1,6 @@
 # Army → Navy conversion inventory
 
-Status: **osha-standard-referencer converted; the other skills not yet.**
+Status: **osha-standard-referencer and exposure-assessment converted; the other skills not yet.**
 Scope: the nine original plugins in this fork (the later oem-clinical-evaluation plugin has no Army citations). Search covered every `.md`, `.py`, `.json` and `.csv` file.
 
 Section 2 combines two kinds of evidence. **Read** = checked in a copy of the document you supplied on 30 December 2026 (page numbers are PDF pages). **Found** = seen only in search results the same day, because the Navy's websites refused automated access; read the document before a skill cites a paragraph or limit from it.
@@ -14,7 +14,7 @@ Section 2 combines two kinds of evidence. **Read** = checked in a copy of the do
 | **ih-site-visit** | Heavy (~70 refs across SKILL.md, report-template, hazard-prompts, rac-tables) | Built on DA Pam 40-503 end to end: OEL hierarchy, RAC tables (App E), shop priority codes (App D), survey frequency, USAPHC report format. Needs a rewrite around OPNAV M-5100.23, OPNAVINST 5100.19F and the IH Field Operations Manual (NMCFHPC M-6290.91), plus new shipboard hazard prompts. |
 | **osha-standard-referencer** | Heavy (`army-overlay.md` 43 refs, SKILL.md 18) | Replace `army-overlay.md` with a `navy-overlay.md`; Level 3 of the workflow points to it. Add the ashore/afloat split and the Medical Surveillance Matrix. |
 | **command-risk-brief** | Moderate, but includes code and a Word template | AR 25-50 memo → SECNAV M-5216.5 (naval letter / memorandum). Needs a new `.dotx` template and changes to `scripts/build_memo.py` (it hard-codes "Department of the Army" and AR 25-50 paragraph rules). HPCON/FPCON are DoD-wide and stay. |
-| **exposure-assessment** | Light (5 refs) | DA Pam 40-503 named as the program that overrides; sampling guidance drawn from the DCPH-A IH Sample Analysis Guide (keep as a source, add Navy lab/guide equivalent). |
+| **exposure-assessment** | *Done, 30 Dec 2026, version 0.2.0.* | Rebuilt on IHFOM Ch. 3 and 4. New `navy-exposure-strategy.md`; EER 1 to 5 in place of AIHA 0 to 4; script rewritten. The DCPH-A guide is kept as a secondary source, with the IHFOM governing. |
 | **field-epi-investigation** | Light in the skill, ~30 refs inside source documents | Skill text: "installation commander", Army toolkit notes. The communicable-disease toolkit files are copies of an **Army source document** (DCPH-A phone numbers, "Soldiers at FTX"); recommend leaving them intact as sources and adding a Navy contacts note (NEPMUs) rather than editing them. AFRME and DRSi are DoD-wide and stay. |
 | cerc-crisis-communicator | None | No change. |
 | hseep-exercise-cycle | None | No change (FEMA/HSEEP is federal). |
@@ -112,7 +112,7 @@ Section 2 combines two kinds of evidence. **Read** = checked in a copy of the do
 | Acceptable | 95th percentile **and** its upper tolerance limit both below the limit | Allows judgment on the 95th percentile | Text |
 | Uncertain | 95th percentile below, tolerance limit above | Same | None |
 | Unacceptable | 95th percentile above the limit | Same | None |
-| Checks first | Shapiro-Wilk test for lognormality; plot over time for trends | Not done by the script | Add, or tell the user to run it in DOEHRS-IH |
+| Checks first | Shapiro-Wilk test for lognormality; plot over time for trends | Not done by the script | *Done:* the script reports a probability-plot correlation and a Spearman trend check, both labelled descriptive, and sends the user to DOEHRS-IH or a statistics package for the real W test. No scipy on this machine, and inventing W critical values would be worse than saying so. |
 | Averages | Minimum variance unbiased estimate of the mean | Simpler estimate | Label or add |
 | Exceedance | Point estimate and its 95% upper confidence limit | Point estimate only | Add |
 | First grouping of workers | Shop plus process | Task and process | Text |
@@ -237,7 +237,7 @@ DOEHRS-IH, DRSi, AFRME (Armed Forces Reportable Medical Events), HPCON (DoDI 620
 ## 4. Suggested order of work
 
 1. **Done, 30 Dec 2026:** osha-standard-referencer, version 0.2.0. `navy-overlay.md` replaces `army-overlay.md`. The plugin validates, but it has not been tried on a real question. The six documents first left out (MANMED Ch. 15, P-5055, P-5010-3, 6224.8D, DoDI 6055.12, M-5102.1) were added the same day.
-2. exposure-assessment (light).
+2. **Done, 30 Dec 2026:** exposure-assessment, version 0.2.0. New `references/navy-exposure-strategy.md`; `interpretation.md` and `seg-and-sampling.md` rewritten to IHFOM Ch. 3 and 4; `exposure_stats.py` rewritten (EER 1 to 5, non-detects always divided by the square root of 2, MVUE arithmetic mean, exceedance fraction with a 95% upper confidence limit, lognormality and trend checks, plus new `priority`, `noise` and `pumpcheck` subcommands). Validated, and the arithmetic was checked against simulated lognormal data; not yet tried on a real question through the skill itself.
 3. ih-site-visit (largest).
 4. command-risk-brief (needs the memo template and script change).
 5. field-epi-investigation notes.

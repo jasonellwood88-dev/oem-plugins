@@ -50,7 +50,7 @@
     {
       "name": "exposure-assessment",
       "source": "./plugins/exposure-assessment",
-      "description": "Occupational exposure assessment: SEGs, sampling strategy, comparison to limits you supply, exposure categories, biological monitoring planning."
+      "description": "Navy occupational exposure assessment: SEGs, sampling strategy, comparison to limits you supply, DOEHRS-IH exposure ratings, biological monitoring planning."
     },
     {
       "name": "oem-clinical-evaluation",
