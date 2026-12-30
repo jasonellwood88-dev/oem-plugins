@@ -1,13 +1,15 @@
 ---
 name: command-risk-brief
-description: Build a decision or risk brief for a commander or other senior leader about a specific threat, event or plan, from one shared SBAR core rendered as a timed spoken script, a one-slide .pptx, and/or an AR 25-50 BLUF memo (.docx). Rates risk to the mission and to force readiness by likelihood x severity (actual and perceived), and recommends an HPCON or FPCON level with triggers. Use when the user must brief or advise a commander, CO, XO, MTF or installation commander, or director on an outbreak, health hazard, disaster, incident, exercise or deployment go/no-go, or says SBAR, BLUF, 3-minute brief, one-slider, or decision brief. Not for routine recurring updates (working-group status, morning or stand-up briefs), press or public messaging (use cerc-crisis-communicator), lectures, operation orders, staff studies, or data analysis.
+description: Build a decision or risk brief for a commander or other senior leader about a specific threat, event or plan, from one shared SBAR core rendered as a timed spoken script, a one-slide .pptx, and/or a BLUF naval letter (.docx). Rates risk to the mission and to force readiness by likelihood x severity (actual and perceived), on the scale the command uses (deliberate risk assessment worksheet or risk assessment code), and recommends an HPCON or FPCON level with triggers. Use when the user must brief or advise a commanding officer, XO, department head, ISIC, MTF, installation or regional commander, or director on an outbreak, health hazard, disaster, incident, exercise or deployment go/no-go, or says SBAR, BLUF, 3-minute brief, one-slider, or decision brief. Not for routine recurring updates (working-group status, morning or stand-up briefs), press or public messaging (use cerc-crisis-communicator), lectures, operation orders, staff studies, or data analysis.
 ---
 
 # Command Risk Brief
 
 **Scope.** A **decision or risk brief**: a leader must decide or direct something about a specific threat, event or plan, and the brief rates risk to the mission and to force readiness. Not for routine recurring updates (working-group status, morning or stand-up briefs), which have no decision and no risk rows: say it is outside this skill and offer a plain BLUF update built by hand.
 
-The brief is built from one core (the same facts, ratings and recommendations), then rendered as a script, slide and/or memo. Building the core first keeps the formats consistent; drafting each separately lets them drift apart. The user supplies the facts and the clinical, operational or legal judgment; you supply structure, wording, timing, and a clear line between what is known and what is not.
+Built for Navy and Marine Corps use: risk management follows **OPNAVINST 3058.1, Navy Risk Control System** (which cancelled OPNAVINST 3500.39), written correspondence follows **SECNAV M-5216.5**, and the command's own direction — usually a NAVADMIN, ALSAFE or BUMED message rather than a standing instruction — overrides anything here.
+
+The brief is built from one core (the same facts, ratings and recommendations), then rendered as a script, slide and/or letter. Building the core first keeps the formats consistent; drafting each separately lets them drift apart. The user supplies the facts and the clinical, operational or legal judgment; you supply structure, wording, timing, and a clear line between what is known and what is not.
 
 ## Step 1: Intake (infer first, ask little)
 
@@ -15,7 +17,9 @@ Extract from the request, and list what you assumed in one short line:
 
 - **Audience and decision**: who is briefed, and what is asked of them (approve, decide, note, direct).
 - **Time**: minutes available. Default 3. This sets the word budget (see Timing).
-- **Formats**: script, one slide, memo. If none was named, build the script and offer the other two in one line; a brief is usually spoken, and the other formats are cheap to add from the core.
+- **Formats**: script, one slide, written letter or memo. If none was named, build the script and offer the other two in one line; a brief is usually spoken, and the other formats are cheap to add from the core.
+- **Risk scale**: which scale the command uses — the deliberate risk assessment worksheet (Extremely High / High / Medium / Low) or the risk assessment code (RAC 1 to 5). Ask if it is not obvious; they have different probability scales and must not be mixed in one brief. Say which you used.
+- **Risk management level**: a decision brief is normally the "make risk decisions" step of **deliberate** risk management. Say so where it helps the audience place the brief, and name which controls are already implemented.
 - **Frame**: SBAR by default (see Step 2). Use another frame only if the user or the unit prescribes one, or the brief is a pure comparison of courses of action; say which you chose.
 - **As-of time**: run `date -u +"%d%H%MZ %b %y"` and upper-case the month (for example `091945Z DEC 26`). Use it as the "current as of" stamp. A brief with no stamp cannot be judged stale or fresh. In a spoken script, say the stamp in full on the first line (digits, zone, month and year: "zero nine two one one eight Zulu, December twenty twenty-six"); a shortened spoken stamp cannot be matched to the written one.
 - **Handling and clearance**: leave a placeholder for handling markings and for who clears the brief. Never assert a classification or marking; the user's local policy decides it.
@@ -61,7 +65,9 @@ Recommend one level when the commander sets or could set one: HPCON for health h
 
 ### Risk rating
 
-Rate every risk by **likelihood x severity** from the matrix, never by feel or memory: print it with `python3 scripts/build_slide.py --print-matrix`. `references/risk-rating.md` covers choosing inputs and using the unit's own matrix. If an input is genuinely unknown the rating is "Not yet assessable" with the reason, and the unknown goes on the unknowns list.
+Rate every risk by **likelihood x severity** from the matrix, never by feel or memory: print it with `python3 scripts/build_slide.py --print-matrix`. For a command that works in risk assessment codes, use `--matrix assets/navy-rac-matrix.json` and write the RAC wording ("RAC 2 (Serious)") in the script and letter. `references/risk-rating.md` covers both scales, the Navy risk management levels, choosing inputs, and using the command's own matrix.
+
+An occupational exposure is rated on neither scale: it takes the IHFOM exposure effect rating and health risk rating from `exposure-assessment` and `ih-site-visit`. Carry it as its own row, labelled with its scale, rather than converting it. If an input is genuinely unknown the rating is "Not yet assessable" with the reason, and the unknown goes on the unknowns list.
 
 ### Facts, judgment and policy
 
@@ -80,9 +86,9 @@ Read `references/templates.md` for the exact layout of each format, then render 
 
 - **Script**: SBAR order, BLUF first, short sentences, spoken numbers, explicit signposts ("Three recommendations"). Convey uncertainty with a fixed pattern: "what we know... what we don't yet know... my judgment is...". Check length with `scripts/brief_timer.py`.
 - **One slide: deliver a `.pptx`, not a text layout.** Write `core.json` (`python3 scripts/build_slide.py --example` prints the shape), run `python3 scripts/build_slide.py core.json brief.pptx`, and send the file. The script derives ratings from likelihood and severity, requires the Mission and Force readiness rows, and warns on overflow. Template options are in `references/templates.md` and `assets/README.md`. If python-pptx is unavailable, use another pptx tool from the same core and say so; never describe the slide in text unless asked. Keep cells to about twelve words. Say whether you could view the rendered slide; if not, tell the user to check fit in PowerPoint.
-- **Memo: deliver a `.docx` in AR 25-50 format.** Write `memo.json` (`python3 scripts/build_memo.py --example`), run `python3 scripts/build_memo.py memo.json brief.docx`. SBAR order, BLUF first, one page. Leave letterhead, office symbol, signature and POC as bracketed placeholders unless supplied, and tell the user to check the file in Word. Format rules and `--template` are in `references/templates.md` section 3. If Python or lxml is unavailable, use the docx skill from the same core and say so.
+- **Written: deliver a `.docx` as a standard naval letter or memorandum.** Build it with the `docx` skill from the same core, using the structure and paragraph numbering in `references/templates.md` section 3. SBAR order, BLUF first, one page. Leave letterhead, SSIC, serial, signature and the point of contact as bracketed placeholders unless supplied, and tell the user to check the file in Word against SECNAV M-5216.5 — this skill carries the structure, not verified page geometry. `scripts/build_memo.py` renders an **Army AR 25-50** memorandum instead, and is kept only for a user who needs that format or who passes their own template with `--template`; do not use it for Navy correspondence.
 
-All three must carry the same ratings, the same unknowns and the same decision. After rendering, compare them against the core and fix any mismatch before delivering.
+All three must carry the same ratings on the same scale, the same unknowns and the same decision. After rendering, compare them against the core and fix any mismatch before delivering.
 
 ## Timing
 
@@ -103,12 +109,12 @@ python3 scripts/brief_timer.py script.txt --minutes 3
 
 If the script runs over, cut in the order in the table; do not speed up the delivery.
 
-**Memo length.** About 400 words, cap 450 (`build_memo.py` reports the count; for a text draft use `scripts/brief_timer.py memo.md --memo`). If over, shrink Background to one or two sentences (never delete it: all four SBAR headings stay), then perceived-risk detail, then secondary recommendations. Always keep the BLUF, ratings, unknowns, the decision, and a one-line verify list that names the items ("Verify: dose count, logger data, manufacturer ruling").
+**Letter length.** About 400 words, cap 450 (use `scripts/brief_timer.py letter.md --memo` on the draft text). If over, shrink Background to one or two sentences (never delete it: all four SBAR headings stay), then perceived-risk detail, then secondary recommendations. Always keep the BLUF, ratings, unknowns, the decision, and a one-line verify list that names the items ("Verify: dose count, logger data, manufacturer ruling").
 
 ## Step 4: Deliver
 
 1. The rendered format(s), clearly separated; the slide as an attached `.pptx`.
-2. Under it: the assumptions (as-of stamp, audience, time, frame), the verify list, and the unknowns that drive the ratings.
+2. Under it: the assumptions (as-of stamp, audience, time, frame, risk scale), the verify list, and the unknowns that drive the ratings.
 3. At most four numbered questions that would change the brief, each with a clause on what it would change. On a revision turn, ask only what is still open.
 4. Offer the formats you did not render, once.
 

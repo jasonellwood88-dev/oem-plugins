@@ -1,6 +1,6 @@
 # Worked example (a test scenario, not a real event)
 
-Scenario: a unit commander is briefed before a two-week overseas exercise while a filovirus outbreak is reported in a neighboring country. Only two facts were given (13 confirmed cases, 8 deaths); everything else is marked unknown. This shows the shape and how uncertainty is carried. It is one pattern: a threat with few facts. A brief about a known, bounded event should be shorter on unknowns and longer on options.
+Scenario: a commanding officer is briefed before a two-week overseas exercise while a filovirus outbreak is reported in a neighboring country. Only two facts were given (13 confirmed cases, 8 deaths); everything else is marked unknown. This shows the shape and how uncertainty is carried. It is one pattern: a threat with few facts. A brief about a known, bounded event should be shorter on unknowns and longer on options.
 
 ## Core (SBAR)
 
@@ -15,7 +15,7 @@ Scenario: a unit commander is briefed before a two-week overseas exercise while 
 | Mission | Seldom x Moderate | Low | Low | Medium (command, host nation); above actual | In place: [host-nation entry screening?] Proposed: contingency dates, travel-limit watch | Low |
 | Force readiness | Occasional x Moderate | Medium | Low | High (troops, families); above actual | Proposed: no travel to affected country, fever plan, malaria prevention | Low |
 
-- Why readiness is higher than mission: ordinary fevers (malaria, dengue, heat) are likely in theater and each one triggers a rule-out that removes a Soldier from duty.
+- Why readiness is higher than mission: ordinary fevers (malaria, dengue, heat) are likely in theater and each one triggers a rule-out that takes a Sailor or Marine off duty, with isolation and medical workload attached.
 - **Anticipated developments.** Most likely: more cases found as testing expands, no spread to the exercise area. Worst plausible: spread to a major city or the trade corridor, with travel limits. Best plausible: contained within the original area. Indicators: case locations, health worker infections, new restrictions.
 - **Unknown variables.** Outbreak location (moves both ratings; check [health ministry, WHO]); trend (moves likelihood); whether all 8 deaths are among the 13 confirmed; host-nation status.
 

@@ -1,0 +1,40 @@
+{
+  "severity": [
+    "I Death/loss",
+    "II Permanent partial",
+    "III Lost workday",
+    "IV First aid"
+  ],
+  "likelihood": [
+    "A Immediate",
+    "B Probable",
+    "C Possible",
+    "D Unlikely"
+  ],
+  "ratings": [
+    [
+      "Extremely High",
+      "Extremely High",
+      "High",
+      "Low"
+    ],
+    [
+      "Extremely High",
+      "High",
+      "Medium",
+      "Low"
+    ],
+    [
+      "High",
+      "Medium",
+      "Low",
+      "Low"
+    ],
+    [
+      "Low",
+      "Low",
+      "Low",
+      "Low"
+    ]
+  ]
+}

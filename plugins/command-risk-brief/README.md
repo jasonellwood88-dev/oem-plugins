@@ -1,6 +1,6 @@
 # command-risk-brief
 
-Builds a decision or risk brief for a commander or senior leader about a specific threat, event or plan. One SBAR core (Situation, Background, Assessment, Recommendation) is rendered as any of: a timed spoken script, a one-slide `.pptx`, or an AR 25-50 BLUF memo (`.docx`).
+Builds a decision or risk brief for a commander or senior leader about a specific threat, event or plan. One SBAR core (Situation, Background, Assessment, Recommendation) is rendered as any of: a timed spoken script, a one-slide `.pptx`, or a BLUF standard naval letter (`.docx`).
 
 **For:** briefing a CO, XO, MTF or installation commander, or director on an outbreak, hazard, incident, exercise or go/no-go.
 
@@ -13,11 +13,12 @@ Builds a decision or risk brief for a commander or senior leader about a specifi
 ## Try these prompts
 - "3-minute brief for the MTF commander on a norovirus cluster in the barracks."
 - "One-slider on whether to proceed with the field exercise given the flu cluster."
-- "BLUF memo recommending an HPCON level for the measles exposure."
+- "BLUF letter recommending an HPCON level for the measles exposure."
 
 ## Requirements
-- Python with `python-pptx` and `lxml` for the slide and memo scripts. The script-only output needs nothing extra.
-- The memo uses an AR 25-50 template bundled in `assets/`.
+- Python with `python-pptx` for the slide script, and `lxml` for the Army memo script. The spoken script and the naval letter need neither.
+- Risk is rated on whichever scale the command uses: the deliberate risk assessment worksheet (Extremely High to Low) or the risk assessment code (RAC 1 to 5, `assets/navy-rac-matrix.json`). Risk management follows OPNAVINST 3058.1, which cancelled OPNAVINST 3500.39.
+- The written brief is a standard naval letter per SECNAV M-5216.5, built with the `docx` skill. **The letter structure is there; the page geometry is not verified** — the manual would not serve to an automated fetch, so check the output against the current manual. `scripts/build_memo.py` still renders the Army AR 25-50 memorandum and is kept only for a user who needs that format.
 
 ## Not for
 Routine status updates, press or public messaging (use `cerc-crisis-communicator`), operation orders, staff studies or data analysis.
@@ -30,5 +31,5 @@ Routine status updates, press or public messaging (use `cerc-crisis-communicator
 ## Feedback wanted
 - Does the output match how your command wants to be briefed? What would you change?
 - Is the risk matrix and HPCON/FPCON logic sound for your setting?
-- Did the slide and memo render cleanly in your Office version?
+- Did the slide and the letter render cleanly in your Office version, and does the letter match SECNAV M-5216.5?
 - Is anything missing or too long for the time given?

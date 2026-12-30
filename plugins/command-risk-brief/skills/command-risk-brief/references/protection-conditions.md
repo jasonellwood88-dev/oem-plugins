@@ -27,6 +27,8 @@ The middle column is the skill's own convention, so each level rests on somethin
 
 The page says commanders set HPCONs from local community risk, with local, state or host-nation guidance, and that installation and local public health guidance applies at any level. Who may set a level and any higher-headquarters minimum come from the chain of command: put "authority to set HPCON: [verify]" on the verify list.
 
+**In the Navy and Marine Corps**, the level is normally set by the installation or regional commander ashore and by the commanding officer for a ship or deployed unit, within whatever minimum the ISIC, the type commander or the combatant commander has directed, and with Navy medicine advising rather than deciding. Current Navy direction usually arrives as a NAVADMIN, an ALSAFE or a BUMED message rather than a standing instruction, so it changes faster than any reference here: name the message the command is operating under, with its date-time group, and put "current HPCON direction and who may set it: [verify]" on the verify list. This skill has no Navy-specific HPCON source, so treat the levels and measures below as the DoD baseline and the command's own direction as authoritative.
+
 ## Measures: seven control categories, by level
 
 The page's own measures are written for a respiratory pandemic and fit one hazard class. To make measures reusable for any hazard, hold them as seven **control categories**, one line per level. The official column below is the page's text placed into the category it belongs to ("none listed" where the page says nothing). The proposed column is this skill's generic wording, to be replaced by the unit's SOP when available.

@@ -1,6 +1,13 @@
 #!/usr/bin/env python3
 """Build an AR 25-50 format memorandum (.docx) from a memo JSON file.
 
+NOT THE NAVY PATH. This renders the ARMY AR 25-50 memorandum and is kept for a
+user who needs that format or who passes their own template with --template.
+Navy correspondence is a standard naval letter per SECNAV M-5216.5, built with
+the docx skill; see references/templates.md section 3. A Navy letter renderer is
+not written yet because the manual could not be retrieved to verify the page
+geometry.
+
 The memo is written into a Word template that carries the Army memo style set
 (Arial, 1-inch margins, the ArmyMemo_25-50 multilevel list, first-page letterhead
 header, continuation-page header, centered page number). The default template is

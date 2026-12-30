@@ -1,6 +1,6 @@
 # Army → Navy conversion inventory
 
-Status: **osha-standard-referencer, exposure-assessment and ih-site-visit converted; command-risk-brief and field-epi-investigation not yet.**
+Status: **osha-standard-referencer, exposure-assessment and ih-site-visit converted. command-risk-brief converted except the written-correspondence renderer (blocked, see below). field-epi-investigation not yet.**
 Scope: the nine original plugins in this fork (the later oem-clinical-evaluation plugin has no Army citations). Search covered every `.md`, `.py`, `.json` and `.csv` file.
 
 Section 2 combines two kinds of evidence. **Read** = checked in a copy of the document you supplied on 30 December 2026 (page numbers are PDF pages). **Found** = seen only in search results the same day, because the Navy's websites refused automated access; read the document before a skill cites a paragraph or limit from it.
@@ -13,7 +13,7 @@ Section 2 combines two kinds of evidence. **Read** = checked in a copy of the do
 |---|---|---|
 | **ih-site-visit** | *Done, 30 Dec 2026, version 0.2.0.* | Rewritten on IHFOM Ch. 2 and App. 2-A to 2-E plus OPNAV M-5100.23. `rac-tables.md` deleted and replaced by `risk-rating.md`; report template rebuilt on App. 2-A; shipboard and corrosion control hazard prompts added. |
 | **osha-standard-referencer** | Heavy (`army-overlay.md` 43 refs, SKILL.md 18) | Replace `army-overlay.md` with a `navy-overlay.md`; Level 3 of the workflow points to it. Add the ashore/afloat split and the Medical Surveillance Matrix. |
-| **command-risk-brief** | Moderate, but includes code and a Word template | AR 25-50 memo → SECNAV M-5216.5 (naval letter / memorandum). Needs a new `.dotx` template and changes to `scripts/build_memo.py` (it hard-codes "Department of the Army" and AR 25-50 paragraph rules). HPCON/FPCON are DoD-wide and stay. |
+| **command-risk-brief** | *Mostly done, 30 Dec 2026, version 0.2.0.* | Risk scales, RM levels, HPCON authority and the worked example converted; `assets/navy-rac-matrix.json` added. **Open:** the naval letter renderer. `scripts/build_memo.py` still builds the Army AR 25-50 memo and is labelled as not the Navy path; the Navy letter is built with the `docx` skill from a structure whose page geometry is unverified. |
 | **exposure-assessment** | *Done, 30 Dec 2026, version 0.2.0.* | Rebuilt on IHFOM Ch. 3 and 4. New `navy-exposure-strategy.md`; EER 1 to 5 in place of AIHA 0 to 4; script rewritten. The DCPH-A guide is kept as a secondary source, with the IHFOM governing. |
 | **field-epi-investigation** | Light in the skill, ~30 refs inside source documents | Skill text: "installation commander", Army toolkit notes. The communicable-disease toolkit files are copies of an **Army source document** (DCPH-A phone numbers, "Soldiers at FTX"); recommend leaving them intact as sources and adding a Navy contacts note (NEPMUs) rather than editing them. AFRME and DRSi are DoD-wide and stay. |
 | cerc-crisis-communicator | None | No change. |
@@ -245,6 +245,10 @@ DOEHRS-IH, DRSi, AFRME (Armed Forces Reportable Medical Events), HPCON (DoDI 620
    - Navy shop priorities are annual / 2 years (3 afloat) / **4 years**, against the Army's annual / 2 / 3. Different top end, same priority numbers.
    - The Navy sets no abatement deadline by RAC number. What exists is the OPNAV 5100/12 deficiency notice for RAC 1-3, Section B returned within 30 days, and a formal abatement plan where correction needs longer. The old skill's 30/90/180-day ladder by RAC was Army and is gone.
    - A hazard keeps its original RAC throughout abatement: not lowered for interim controls, not raised for attention.
-4. command-risk-brief (needs the memo template and script change).
+4. **Mostly done, 30 Dec 2026:** command-risk-brief, version 0.2.0. Converted: the skill description and framing (OPNAVINST 3058.1, which cancelled 3500.39); the three risk management levels and the five deliberate steps; both rating scales, with the DoDI 6055.01 RAC matrix added as `assets/navy-rac-matrix.json` for `build_slide.py --matrix`; a note that an occupational exposure is rated on the IHFOM scale and not converted into a RAC; HPCON authority in the Navy (installation or regional commander ashore, CO afloat, direction arriving by NAVADMIN, ALSAFE or BUMED message, Navy medicine advising not deciding); the worked example recast; and `references/templates.md` section 3 rewritten as the standard naval letter.
+
+   **Open item: the written-correspondence renderer.** SECNAV M-5216.5 could not be retrieved — `marines.mil` returned 403, both `secnav.navy.mil/doni` paths returned a "Request Rejected" block page, and `usmcu.edu` returned 403 — so the page geometry (margins, SSIC block placement, line spacing, signature offset) is not verified. What is in the skill is the letter's element order, label punctuation (`From:`, `To:`, `Via:`, `Subj:`, `Ref:`, `Encl:`, `Copy to:`), reference and enclosure labelling, and the 1. / a. / (1) / (a) paragraph scheme, flagged in the skill itself as unverified. `scripts/build_memo.py` and `assets/AR25-50-memo-template.dotx` are untouched and relabelled as the Army format, not the Navy path.
+
+   **To finish it, two things are needed from the user:** a copy of SECNAV M-5216.5 (the current edition), and a command letter `.dotx` to carry the styles and letterhead, as the Army template was supplied for the original. Then write `build_letter.py` on the same JSON core and retire `build_memo.py` or keep it behind `--format army`.
 5. field-epi-investigation notes.
 6. Rename plugins, update `marketplace.json` and READMEs, install your fork alongside the Army one.

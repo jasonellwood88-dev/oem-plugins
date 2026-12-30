@@ -62,18 +62,30 @@ Template: the zones are drawn inside whatever template is used (default `assets/
 
 Rules: color shows rating only and is always paired with the rating word, so it survives a grayscale print; no paragraphs; every cell short enough to read from the back of a room. Check the output for text fit; the builder warns on likely overflow but is an estimate, so view the slide before presenting.
 
-## 3. SBAR memo (AR 25-50 format, built as .docx by script)
+## 3. SBAR written brief (standard naval letter, built as .docx)
 
-Default: deliver a Word file, not text. Write the core as `memo.json` (`python3 scripts/build_memo.py --example` prints the shape) and run `python3 scripts/build_memo.py memo.json brief.docx`. The script fills `assets/AR25-50-memo-template.dotx` (the user's AR 25-50 template; swap in a unit template with `--template`, provided it keeps the same structure). It sets the letterhead, office symbol and date, MEMORANDUM FOR and SUBJECT lines, numbered paragraphs, signature block and enclosures, and reports the word count against the 450 cap.
+Default: deliver a Word file, not text. Build it with the `docx` skill from the same core.
 
-AR 25-50 rules the script enforces or relies on (from the template's own guidance):
-- Office symbol at the left margin and date at the right ("9 December 2026"); "MEMORANDUM FOR RECORD" or the addressee; "SUBJECT: ..." line.
-- Number paragraphs 1., 2., ... only when there is more than one. Subparagraphs: a., (1), (a); at most three levels of subdivision; a paragraph that is subdivided needs at least two subparagraphs (never a lone "a." without "b.").
-- Single-spaced, blank line between paragraphs, no tables in the body (use subparagraphs for the risk rows).
-- Last paragraph is the point of contact. Signature block five single spaces below the last paragraph; "Encl" (or "2 Encls") sits flush left on the first signature line.
-- First page carries the letterhead; later pages carry office symbol, subject and page number.
+> **State of this section.** The structure below is the standard naval letter as commonly used, and it is what the skill renders. The page geometry (margins, the exact placement of the SSIC block, line spacing, how far the signature sits below the text) has **not** been verified against SECNAV M-5216.5 for this skill: the manual is published but the three hosts tried would not serve it to an automated fetch. Tell the user to check the output against the current manual, and say that you did. If the user supplies the manual or a command letter template, this section and a renderer can be finished properly.
 
-SBAR mapping (paragraph lead-ins in bold):
+Elements, in order:
+- **Letterhead**: DEPARTMENT OF THE NAVY, the command name and address. Bracketed placeholders unless supplied.
+- **Sender's symbols block**, upper right below the letterhead: the standard subject identification code (SSIC), the originator's code, the serial if one is assigned, and the date. Bracketed placeholders unless supplied.
+- **From:** the command or officer sending it. **To:** the addressee. **Via:** each intermediate addressee, numbered (1), (2) when there is more than one. Omit Via entirely when there is none.
+- **Subj:** the subject in ALL CAPITALS, as short as it can be and still say what the letter is about.
+- **Ref:** references lettered (a), (b), (c), each on its own line.
+- **Encl:** enclosures numbered (1), (2), each on its own line. Omit either line when there is none.
+- **Body**, numbered paragraphs: `1.`, then subparagraphs `a.`, then `(1)`, then `(a)`. A paragraph that is subdivided needs at least two subparagraphs — never a lone "a." without "b.". Single-spaced, with a blank line between paragraphs. No tables in the body: carry the risk rows as subparagraphs.
+- **Point of contact** as the last numbered paragraph.
+- **Signature block**, below the text on the right. Bracketed placeholder unless supplied.
+- **Copy to:** block at the bottom left, where there are copy addressees.
+- Later pages carry the **Subj:** continuation line and the page number.
+
+Handling and classification markings are applied in Word per local policy, never generated here.
+
+`scripts/build_memo.py` builds an **Army AR 25-50 memorandum** (office symbol and date, MEMORANDUM FOR, SUBJECT, numbered paragraphs, signature block) into `assets/AR25-50-memo-template.dotx`. It is kept for a user who needs that format, or who passes a template of their own with `--template`. It is not the Navy path: do not use it for Navy correspondence.
+
+SBAR mapping (paragraph lead-ins in bold), numbered as a naval letter:
 
 ```
 1. Situation. BLUF: [assessment, recommendation, decision requested]. Confirmed: [facts, source, as-of DTG].
@@ -89,12 +101,12 @@ SBAR mapping (paragraph lead-ins in bold):
    c. Recommended HPCON [level] (current: [level]). Why: [descriptor words, source]. Raise to [level] if [trigger]; lower to [level] if [trigger]. Measures: [official / proposed].
    d. Decision requested: [exact ask, decision-by time].
 5. Items to verify. [One line naming each item.]
-6. POC. The point of contact for this memorandum is [RANK Last, First] at [phone or email].
+6. POC. The point of contact for this letter is [Rank Last, First] at [phone or email].
 ```
 
-Rules specific to this skill: the matrix word for severity (Moderate) and risk (Medium) stay distinct; handling and classification markings are placed in Word per local policy, not generated; letterhead, office symbol and signature fields stay as bracketed placeholders until the user supplies them. Length: about 400 words, cap 450. Shrink Background to one or two sentences first (keep every SBAR paragraph), then perceived-risk detail, then secondary actions. Keep a one-line verify list that names the items.
+Rules specific to this skill: the matrix word for severity (Moderate) and risk (Medium) stay distinct; ratings stay on one scale throughout (worksheet or RAC, never both); handling and classification markings are placed in Word per local policy, not generated; letterhead, SSIC, serial and signature fields stay as bracketed placeholders until the user supplies them. Length: about 400 words, cap 450. Shrink Background to one or two sentences first (keep every SBAR paragraph), then perceived-risk detail, then secondary actions. Keep a one-line verify list that names the items.
 
-If the unit prescribes a different memo format, pass its template with `--template` or map these fields into it by hand; do not invent a format that conflicts with local policy.
+If the command prescribes a different format, use its template or map these fields into it by hand; do not invent a format that conflicts with local policy. A command's own letter template beats anything reconstructed here.
 
 ## 4. Likely-questions block
 

@@ -20,7 +20,7 @@
     {
       "name": "command-risk-brief",
       "source": "./plugins/command-risk-brief",
-      "description": "Builds an SBAR decision/risk brief for a commander as a spoken script, one-slide .pptx and/or AR 25-50 BLUF memo, with HPCON/FPCON recommendation."
+      "description": "Builds an SBAR decision/risk brief for a Navy commander as a spoken script, one-slide .pptx and/or a BLUF standard naval letter, with HPCON/FPCON recommendation."
     },
     {
       "name": "ih-site-visit",
