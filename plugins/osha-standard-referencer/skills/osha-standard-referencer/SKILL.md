@@ -1,7 +1,7 @@
 ---
 name: osha-standard-referencer
 description: >
-  Use this skill for any query involving OSHA standards, occupational exposure limits, regulatory requirements, or medical surveillance in an OEM clinical context. Trigger when the user names a chemical, hazard, or job task and asks what standard applies, what the PEL/REL/TLV is, what medical surveillance is required, or what CFR citation governs it. Also trigger when the user describes a clinical OEM encounter (pre-placement, medical surveillance, fitness-for-duty) and asks what regulatory framework applies. Trigger on phrases like "what does OSHA say about X," "what's the limit for X," "what surveillance is required for X," "does an Army overlay apply," "is this OSHA recordable," or "what standard covers this job task." Use even when the user only partially specifies the hazard or scenario — the workflow is designed to disambiguate. This skill lives inside an OEM residency Project and assumes familiarity with standard OEM frameworks and regulatory terminology.
+  Use this skill for any query involving OSHA standards, occupational exposure limits, regulatory requirements, or medical surveillance in a Navy OEM clinical context, ashore or afloat. Trigger when the user names a chemical, hazard, or job task and asks what standard applies, what the PEL/REL/TLV is, what medical surveillance is required, or what CFR citation governs it. Also trigger when the user describes a clinical OEM encounter (pre-placement, medical surveillance, fitness-for-duty) and asks what regulatory framework applies. Trigger on phrases like "what does OSHA say about X," "what's the limit for X," "what surveillance is required for X," "does a Navy rule apply," "is this OSHA recordable," or "what standard covers this job task." Use even when the user only partially specifies the hazard or scenario — the workflow is designed to disambiguate. This skill lives inside an OEM residency Project and assumes familiarity with standard OEM frameworks and regulatory terminology.
 ---
 
 # OSHA Standard Referencer
@@ -49,16 +49,21 @@ If no specific standard applies, check whether the General Duty Clause (GDC) is 
 
 The GDC does not generate enforceable PELs or medical surveillance requirements directly, but NIOSH RELs and ACGIH TLVs become the de facto benchmarks for "recognized hazard" determinations. Note this explicitly in the output.
 
-### Level 3: Army-Specific Overlay
-After establishing the federal OSHA baseline, check for applicable Army regulatory overlay. See `references/army-overlay.md` for guidance on when and how Army regulations modify the OSHA baseline.
+### Level 3: Navy and DoD Overlay
+After the OSHA baseline, always read `references/navy-overlay.md`. It covers forces ashore and afloat, says which document governs what, and lists the hazards where Navy or DoD rules differ from OSHA.
+
+Settle three things, or assume and say so:
+- **Ashore or afloat?** Some numbers differ. If unknown and it matters, give both.
+- **Civilian, service member or contractor?**
+- **Who runs the clinic**, the Navy or the Defense Health Agency?
 
 Primary sources:
-- **DA Pam 40-503** (Army Industrial Hygiene Program) — the primary Army IH policy document; often establishes more stringent surveillance requirements or additional exam components
-- **AR 40-5** (Preventive Medicine) — broad Army PM framework
-- **AR 385-10** (Army Safety Program) — safety program requirements that may interact with IH standards
-- **Army Directive / MEDCOM Policy** — check for any current directives relevant to the specific hazard
+- **DoDM 6055.05**: DoD medical surveillance and qualification exams
+- **OPNAV M-5100.23**: Navy safety and occupational health, ashore
+- **OPNAVINST 5100.19F**: the same, afloat
+- **Medical Matrix (NMCFHPC-M OM 6260)**: exam content and frequency, not who is enrolled
 
-Determine whether the Army overlay **supplements** (adds requirements to) or **supersedes** (replaces or modifies) the OSHA standard. State this explicitly.
+State whether the overlay **supplements** OSHA (the usual case) or **replaces** a value with a stricter one. Cite the document and paragraph. If the question goes past what the overlay file says, name the document and send the user to it; do not state its requirements from memory.
 
 ---
 
@@ -66,13 +71,16 @@ Determine whether the Army overlay **supplements** (adds requirements to) or **s
 
 Pull all three exposure limit values where available. Always present all three; always flag conflicts.
 
-| Limit Type | Issuing Body | Regulatory Status | Typical Primacy in Military OEM |
+| Limit Type | Issuing Body | Regulatory Status | Role in Navy OEM |
 |---|---|---|---|
-| PEL | OSHA | Legally enforceable | Regulatory floor — often outdated |
-| REL | NIOSH | Recommended, not enforceable | Often more protective; preferred for clinical guidance |
-| TLV | ACGIH | Consensus guideline | Often most current; updated annually |
+| PEL | OSHA | Legally enforceable | Governs, unless a Navy limit is stricter |
+| Navy limit | Navy | Navy policy | Governs where stricter than the PEL, or where there is no PEL |
+| TLV | ACGIH | Consensus guideline | Governs as best practice where neither exists; otherwise reported alongside |
+| REL | NIOSH | Recommended, not enforceable | Added by professional judgment; useful clinical context |
 
-**Units**: Express in the correct units for the substance — mg/m³, ppm, f/cc (fibers for asbestos/silica), dBA (noise). State the averaging time (TWA, STEL, ceiling).
+This order comes from OPNAV M-5100.23 para B0104b. Give the user a value only if you can cite its source. ACGIH updates TLVs yearly: ask the user to confirm the TLV in their current copy.
+
+**Units**: Express in the correct units for the substance — mg/m³, ppm, f/cc (asbestos fibers), dBA (noise). State the averaging time (TWA, STEL, ceiling).
 
 **Regulatory terminology to use precisely**:
 - **TWA (Time-Weighted Average)**: 8-hour unless otherwise specified
@@ -83,15 +91,15 @@ Pull all three exposure limit values where available. Always present all three; 
 
 **Conflict flagging rule**: If the NIOSH REL or ACGIH TLV is more protective (lower) than the OSHA PEL, flag this explicitly with language such as:
 
-> ⚠️ **PEL/REL Conflict**: The OSHA PEL of [X] is less protective than the NIOSH REL of [Y] / ACGIH TLV of [Z]. The OSHA PEL has not been updated since [year]. In a military occupational health context, clinical practice should be guided by the more protective NIOSH REL or ACGIH TLV. DA Pam 40-503 may specify the applicable threshold.
+> ⚠️ **Limit conflict**: The OSHA PEL of [X] is less protective than the NIOSH REL of [Y] / ACGIH TLV of [Z]. The PEL [or stricter Navy limit] remains the compliance limit. Report the lower value too. Controls to reach it are recommended, not required, and it is useful context for counseling and clinical judgment.
 
-This flag is mandatory whenever the values diverge. Many OSHA PELs date from the 1971 adoption of Walsh-Healey Act standards and are well-known to be less protective than current science supports (e.g., silica, benzene, lead, noise).
+This flag is mandatory whenever the values diverge. Many PELs date from 1971 and are less protective than current science supports. Do not assume this for every substance: silica, beryllium and hexavalent chromium, for example, have much newer standards.
 
 ---
 
 ## Step 4 — Medical Surveillance Requirements
 
-Extract the following for each applicable standard. Where the OSHA standard specifies, follow it exactly. Where Army overlay modifies, document both.
+Extract the following for each applicable standard. Where the OSHA standard specifies, follow it exactly. Where the Navy or DoD overlay modifies, document both.
 
 ### 4a. Trigger Conditions
 What triggers enrollment in the medical surveillance program?
@@ -101,12 +109,14 @@ What triggers enrollment in the medical surveillance program?
 - Job classification triggers (e.g., any employee with potential for occupational bloodborne pathogen exposure)
 - Respirator use triggers (1910.134 — any required respirator use triggers medical evaluation)
 - Prior diagnosis or abnormal finding
+- For substances without their own OSHA standard, the Navy sources give two different triggers. Show both (see the overlay, section 3).
 
 ### 4b. Examination Frequency
 - Initial/pre-placement exam timing
 - Periodic surveillance interval (annual, biennial, per exposure metric, etc.)
 - Termination of employment exam if required
 - Triggered exams (e.g., after accidental high-dose exposure, symptoms, abnormal lab)
+- The Medical Matrix program number and its frequency, if there is one
 
 ### 4c. Required Exam Components
 Be specific. For each standard, list:
@@ -128,9 +138,10 @@ Most substance-specific standards require a written opinion to the employer. Not
 
 Not all standards include MRP. Check explicitly. Where MRP exists:
 
-- **MRP trigger**: the clinical or biological finding that requires removal from exposure (e.g., blood lead ≥50 µg/dL for general industry lead standard; elevated audiometric threshold shift)
+- **MRP trigger**: the clinical or biological finding that requires removal from exposure (e.g., for lead in general industry, OSHA uses one result ≥60 µg/dL or an average of three ≥50; DoD is stricter, see the overlay). A hearing threshold shift leads to follow-up and refitting, not MRP
 - **Return-to-work criteria**: what must be achieved before the worker may return to exposure
-- **Economic protections**: whether the standard requires maintenance of earnings, seniority, and benefits during removal (lead and cadmium standards include these; most do not)
+- **Economic protections**: whether the standard requires maintenance of earnings, seniority, and benefits during removal (lead, cadmium, benzene, formaldehyde, methylene chloride and beryllium are among those that do; check the text of the standard)
+- **Service members**: DoD lead removal levels apply to them too, but OSHA pay protection is not the mechanism
 - **MRP record**: document in medical record; communicate determination to employer without revealing specific findings
 
 If no MRP exists under the applicable standard, state this explicitly so the clinical record is clear.
@@ -145,7 +156,7 @@ For pre-placement, surveillance, FFD and return-to-work exams, also read `refere
 
 ### Pre-Placement Exam
 - What baseline measures are required before exposure begins?
-- What findings, if any, would constitute a restriction or disqualification — and under what framework? (Note: ADA direct threat analysis applies for federal civilian employees; Army-specific fitness standards may apply for uniformed personnel)
+- What findings, if any, would constitute a restriction or disqualification — and under what framework? (Civilians: 5 CFR 339, and direct threat analysis under 29 CFR 1630. Service members: MANMED Chapter 15 and community standards. Certification exams: only the elements listed in the Medical Matrix)
 - Are there regulatory-specified baseline measurements (e.g., baseline audiogram within 6 months of first hazardous noise exposure; baseline blood lead before lead exposure)?
 - What documentation must go to the employer vs. remain confidential?
 
@@ -156,14 +167,15 @@ For pre-placement, surveillance, FFD and return-to-work exams, also read `refere
 
 ### Fitness-for-Duty (FFD) / Return-to-Work Exam
 - Does the standard specify FFD criteria, or is this a clinical judgment call?
-- If military-specific: note intersection with AR 40-501 (Standards of Medical Fitness) or relevant MOS-specific requirements
+- For service members: note MANMED (NAVMED P-117) Chapter 15 and any special duty or community standard
 - What documentation is required for the record and for the commander/employer?
 - Write restrictions in terms of capacity, limitation, risk and restriction; tolerance is not a medical determination (ACOEM). Set function-based return-to-work goals and consider modified duty early.
 
 ### Respirator Medical Evaluation (if applicable under 1910.134)
-- PLHCP-completed questionnaire review is the minimum; exam is required only if PLHCP determines it necessary or employer requires it
+- PLHCP review of the worker-completed questionnaire is the minimum; exam is required only if PLHCP determines it necessary or employer requires it
 - PAPR vs. negative-pressure APF considerations
 - Written recommendation to employer (fit/not fit; any limitations)
+- Service members with a current Periodic Health Assessment and no deployment-limiting condition count as qualified (see the overlay)
 
 ---
 
@@ -177,20 +189,24 @@ ALWAYS produce a reference block using this exact template:
 
 **Applicable Standard(s)**
 - [Standard name], [CFR citation] ([industry sector])
-- [Army overlay if applicable] ([AR/DA Pam citation])
+- [Navy or DoD rule if applicable] ([document and paragraph])
+- *Setting assumed*: [ashore / afloat; civilian / service member / contractor]
 
 **Exposure Limits**
 
-| Parameter | OSHA PEL | NIOSH REL | ACGIH TLV |
-|---|---|---|---|
-| TWA | [value + units] | [value + units] | [value + units] |
-| STEL / Ceiling | [value or N/A] | [value or N/A] | [value or N/A] |
-| Action Level | [value or N/A] | — | — |
+| Parameter | OSHA PEL | Navy limit | NIOSH REL | ACGIH TLV |
+|---|---|---|---|---|
+| TWA | [value + units] | [value or "none found"] | [value + units] | [value + units] |
+| STEL / Ceiling | [value or N/A] | [value or N/A] | [value or N/A] | [value or N/A] |
+| Action Level | [value or N/A] | [value or N/A] | — | — |
+
+*Governing limit*: [which one, and why]
 
 > ⚠️ [Flag if PEL is less protective than REL/TLV — mandatory when divergence exists]
 
 **Medical Surveillance Requirements**
 - *Trigger*: [condition(s) that enroll a worker in the surveillance program]
+- *Medical Matrix program*: [name and number, or "none"]
 - *Frequency*: [initial / periodic / termination / triggered exam intervals]
 - *Required components*: [history, physical, biological monitoring, ancillary testing]
 - *Written opinion*: [what must be communicated to employer; what must be kept confidential]
@@ -198,13 +214,13 @@ ALWAYS produce a reference block using this exact template:
 **Medical Removal Protections**
 - [MRP trigger / return criteria / economic protections — or "No MRP under this standard"]
 
-**Army-Specific Modifications**
-- [DA Pam 40-503 or AR overlay — note whether it supplements or supersedes OSHA; or "No Army-specific overlay identified"]
+**Navy and DoD Modifications**
+- [What changes from OSHA, with citation; note any ashore/afloat difference; or "No Navy or DoD difference identified"]
 
 **Clinical Translation — [Exam Type]**
 > *What this means for the [pre-placement / surveillance / FFD / respirator] exam:*
 - [Actionable guidance on what to do in the clinic, what to document, what to communicate]
-- [Flag any ADA, fitness standard, or Army-specific considerations]
+- [Flag any direct threat, fitness standard, or Navy-specific considerations]
 - [Note any gaps where regulatory guidance is absent and clinical judgment governs]
 
 ---
@@ -217,12 +233,14 @@ If the user is deciding how to sample, how to group workers, or whether measured
 
 ## Edge Cases and Flags
 
-**No specific OSHA standard exists**: State this explicitly. Apply GDC framework. Use NIOSH REL and/or ACGIH TLV as the benchmark for "recognized hazard." Note that medical surveillance is not required by regulation but may be indicated clinically or per DA Pam 40-503.
+**No specific OSHA standard exists**: State this explicitly. Apply GDC framework. Use NIOSH REL and/or ACGIH TLV as the benchmark for "recognized hazard." Note that medical surveillance is not required by regulation but may be indicated clinically or under Navy guidance (overlay, section 3).
 
 **Multiple overlapping standards**: List all applicable standards. Note which takes primacy (typically the most substance-specific). Apply most protective medical surveillance requirement from any applicable standard.
 
-**Conflicting Army overlay**: If Army overlay conflicts with OSHA standard, note the conflict and flag for supervisory chain or safety officer review. Army policy generally cannot be less protective than OSHA for civilian employees; different rules may apply to uniformed personnel.
+**Conflicting Navy rule**: If a Navy rule looks less protective than OSHA, note it and refer it to the safety office. Only CNO N09F can approve a deviation, in writing. If two Navy or DoD documents disagree, cite both, prefer the newer DoD manual over an older service one, and say why.
 
-**Standard is outdated or under litigation**: Note this if known (e.g., OSHA's 1971 PELs for substances like silica, benzene, and many solvents). Direct clinical practice toward NIOSH REL or ACGIH TLV.
+**Army or Air Force question**: This version covers the Navy. Give the OSHA and DoD content, and say that the service-specific part needs that service's own guidance.
+
+**Standard is outdated or under litigation**: Note this if known (e.g., the 1971 PELs for many solvents). Report the REL and TLV alongside the governing limit.
 
 **Exam type unclear**: Ask the user which exam type (pre-placement, periodic surveillance, FFD, respirator evaluation) to tailor the Clinical Translation section. If the scenario makes it obvious, proceed and note the assumption.

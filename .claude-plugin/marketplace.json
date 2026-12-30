@@ -30,7 +30,7 @@
     {
       "name": "osha-standard-referencer",
       "source": "./plugins/osha-standard-referencer",
-      "description": "Finds the OSHA standard, exposure limits (PEL/REL/TLV), medical surveillance and removal protections for a hazard or job task, with an Army overlay and a clinical translation."
+      "description": "Finds the OSHA standard, exposure limits (PEL/REL/TLV), medical surveillance and removal protections for a hazard or job task, with Navy and DoD rules, ashore and afloat, and a clinical translation."
     },
     {
       "name": "rca",

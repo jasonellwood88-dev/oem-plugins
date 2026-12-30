@@ -2,7 +2,7 @@
 
 Summary of 29 CFR 1904.5, 1904.7, 1904.10 and 1904.29, checked against eCFR text current to 28 December 2026. Confirm the current text before citing it.
 
-**Who it covers.** Part 1904 binds employers. Federal agencies follow it for civilian employees through 29 CFR Part 1960. Uniformed members' injuries are reported under DoD and service mishap rules instead; confirm the governing instruction. State-plan states may differ.
+**Who it covers.** Part 1904 binds employers. Federal agencies follow it for civilian employees through 29 CFR Part 1960. Uniformed members' injuries are reported under DoD and service mishap rules instead (Navy and Marine Corps: OPNAV M-5102.1 / MCO 5100.29C Vol 9, entered in RMI); see `navy-overlay.md` section 6. State-plan states may differ.
 
 **Who decides.** The employer records the case, relying on the clinician's diagnosis, treatment and limits. Recordability is not a compensation decision or a finding of fault, and it uses a different test from a medical causation opinion.
 
@@ -51,6 +51,8 @@ Treatment that is recommended but refused by the worker still counts.
 Record when both are true **in the same ear**:
 1. A work-related standard threshold shift: an average change of 10 dB or more at 2, 3 and 4 kHz from baseline (or the revised baseline after an earlier recorded loss). Age adjustment is allowed.
 2. An average level of 25 dB or more at those frequencies. Age adjustment is **not** allowed.
+
+DoD hearing programs do not apply age correction at either step (DoDI 6055.12 para 3.8f).
 
 A retest within 30 days that does not confirm the shift means no entry. If a clinician finds, applying 1904.5, that the loss is not work-related, it need not be recorded.
 
