@@ -915,7 +915,7 @@ Tularemia
  Sex (male (M), female (F), non-binary (X))
  Occupation (job series (MOS for Army Enlisted; AOC for Army Officer))
 
-> **Navy note (added here, not part of the toolkit):** for Navy personnel record rating and NEC for enlisted members and designator for officers; for Marines, MOS. Record the ship, squadron or unit and the work centre as well: in the Navy these are what tie a case to a shared exposure.
+> **Navy note (added here, not part of the toolkit):** for Navy personnel record rating and NEC for enlisted members and designator for officers; for Marines, MOS. Record the ship, squadron or unit and the work centre as well: in the Navy these are what tie a case to a shared exposure. The family member prefix is a DEERS convention and works the same for every service, so FMP 20 is the sponsor whatever their service. The help desk listed below is the DoD DRSi desk at Aberdeen; for a Navy or Marine Corps case the supporting NEPMU is usually the faster first call.
  Place of occupation/unit/school/childcare facility
  For further information, contact DRSi and Reportable Medical Event Help Desk:
  DSN: 867-2377, COMM: 410-417-2377
