@@ -9,8 +9,8 @@ description: >
   "apportionment," "aggravation," "fitness for duty," "return to work," "work restrictions," "modified
   duty," "light duty," "delayed recovery," "symptom magnification," "malingering," "Waddell," "workers'
   comp," occupational asthma, dermatitis or hearing loss in one worker, or a request to write up an
-  examinee or claimant. Not for workplace surveys (ih-site-visit), sampling (exposure-assessment), or
-  finding the OSHA standard and surveillance requirements for a hazard (osha-standard-referencer).
+  examinee or claimant. Not for workplace surveys (ih-site-visit-navy), sampling (exposure-assessment-navy), or
+  finding the OSHA standard and surveillance requirements for a hazard (osha-standard-referencer-navy).
 ---
 
 # OEM Clinical Evaluation
@@ -39,7 +39,7 @@ The method follows ACOEM practice guidelines, summarized in this skill's referen
 4. **No impairment ratings from memory.** Ratings must use the rating system and edition the jurisdiction requires (often not the latest AMA Guides edition, or a state schedule). Do not reproduce rating tables. Lay out the inputs and show the calculation steps the user performs from their own copy.
 5. **Never label malingering from a screen.** Non-organic signs (for example, Waddell signs) screen for distress; they do not prove malingering. Keep observations factual, consider the full gradient in `references/atypical-presentations.md`, and recommend formal response-bias testing by a psychologist when it matters.
 6. **Facts, then opinions.** Every output separates what was reported, what was observed, what records show, and what the examiner concludes. Cite the record for each fact used in an opinion.
-7. **Exposure numbers come from the user.** Do not supply exposure limits or measurements from memory. Hand off to `exposure-assessment` or `osha-standard-referencer` when they are needed.
+7. **Exposure numbers come from the user.** Do not supply exposure limits or measurements from memory. Hand off to `exposure-assessment-navy` or `osha-standard-referencer-navy` when they are needed.
 
 ## Step 0: Frame the evaluation (always first)
 
@@ -49,7 +49,7 @@ Settle these before any analysis. Infer what you can and ask only for the rest.
 - **The examiner's role**: treating physician, consultant, or independent examiner. If the user is treating *and* asked to give an independent opinion (dual agency), flag the conflict and suggest an independent examiner. See `references/ime-practice.md`.
 - **Requester and the exact questions** to be answered. An IME answers the referral questions; list them verbatim and number them.
 - **Jurisdiction and system**: state workers' compensation, federal civilian (FECA), longshore or maritime (Jones Act), railroad (FELA), military (line-of-duty, limited duty, medical board), disability insurance, or employer fitness-for-duty program. Each has its own causation standard, MMI definition and rating method.
-- **Population**: civilian employee (ADA and EEOC rules apply to medical inquiries and restrictions) or uniformed service member (service fitness standards apply; use the service overlay in `osha-standard-referencer` if installed).
+- **Population**: civilian employee (ADA and EEOC rules apply to medical inquiries and restrictions) or uniformed service member (service fitness standards apply; use the service overlay in `osha-standard-referencer-navy` if installed).
 
 ## First-visit path (new injury or illness)
 
@@ -67,7 +67,7 @@ If recovery stalls, go to `references/work-disability.md`. If a formal opinion i
 
 ## Step 1: Gather the record
 
-Use the checklists in `references/ime-practice.md`. Build a dated chronology from the records, with the earliest records nearest the event given the most weight. Note records known to exist but not yet provided; opinions that depend on them stay provisional. Ask for exposure evidence (IH sampling, ergonomic evaluations, job descriptions with quantified demands, video of tasks) and rate its quality with `exposure-assessment` if available.
+Use the checklists in `references/ime-practice.md`. Build a dated chronology from the records, with the earliest records nearest the event given the most weight. Note records known to exist but not yet provided; opinions that depend on them stay provisional. Ask for exposure evidence (IH sampling, ergonomic evaluations, job descriptions with quantified demands, video of tasks) and rate its quality with `exposure-assessment-navy` if available.
 
 ## Step 2: History and examination
 
@@ -93,12 +93,12 @@ Use `assets/evaluation-report-template.md`. Plain language: lawyers, adjusters, 
 
 ## Handoffs
 
-- `exposure-assessment`: quantifying the worker's exposure and rating the quality of exposure evidence for a causation opinion.
-- `osha-standard-referencer`: the OSHA standard, exposure limits, surveillance and medical removal rules behind an exam, OSHA recordability, and the service overlay for uniformed members.
-- `ih-site-visit`: a worksite visit to see the job and its demands.
-- `field-epi-investigation`: when several similar cases suggest a cluster.
+- `exposure-assessment-navy`: quantifying the worker's exposure and rating the quality of exposure evidence for a causation opinion.
+- `osha-standard-referencer-navy`: the OSHA standard, exposure limits, surveillance and medical removal rules behind an exam, OSHA recordability, and the service overlay for uniformed members.
+- `ih-site-visit-navy`: a worksite visit to see the job and its demands.
+- `field-epi-investigation-navy`: when several similar cases suggest a cluster.
 - `rca`: when the injury needs a root cause analysis to prevent the next one.
-- `command-risk-brief`: when leaders need a decision brief about a worker's duty status or a workplace hazard.
+- `command-risk-brief-navy`: when leaders need a decision brief about a worker's duty status or a workplace hazard.
 
 ## Output style
 

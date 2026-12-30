@@ -1,0 +1,8 @@
+{
+  "name": "exposure-assessment-navy",
+  "version": "0.3.0",
+  "description": "Navy occupational exposure assessment: SEGs, sampling strategy, comparison to limits you supply, DOEHRS-IH exposure ratings, biological monitoring planning.",
+  "author": {
+    "name": "jasonellwood88-dev"
+  }
+}

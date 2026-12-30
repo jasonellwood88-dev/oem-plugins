@@ -18,7 +18,7 @@ It drafts first, then asks 3 to 6 questions that would sharpen the draft, then r
 References on messaging and audiences, psychology of crises, community engagement, communication plans, media, spokesperson prep, digital engagement and a spokesperson card template.
 
 ## Related
-Briefs and decision papers for a commander go to the `command-risk-brief` plugin. Installing both works best.
+Briefs and decision papers for a commander go to the `command-risk-brief-navy` plugin. Installing both works best.
 
 ## Limits
 - Use bracketed placeholders for facts you haven't confirmed. Do not publish a number the draft invented.

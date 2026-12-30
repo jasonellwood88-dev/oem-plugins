@@ -1,0 +1,8 @@
+{
+  "name": "ih-site-visit-navy",
+  "version": "0.3.0",
+  "description": "Navy industrial hygiene workplace surveys ashore and afloat: field data collection (Survey Mode) and an IH survey report .docx (Report Mode) following the Navy IH Field Operations Manual and OPNAV M-5100.23.",
+  "author": {
+    "name": "jasonellwood88-dev"
+  }
+}

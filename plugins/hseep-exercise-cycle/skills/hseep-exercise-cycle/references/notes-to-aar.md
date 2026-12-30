@@ -54,7 +54,7 @@ The AAR/IP is the start of improvement, not the end. After the After-Action Meet
 - **Validation.** Define how each action will be shown to work (a later drill, a tabletop on the same objective, an observed real event, a document review with evidence). An action is closed on evidence of validation, not when the work is completed.
 - **Trends.** Compare against prior AARs: a recurring finding points to a deeper cause (a plan owner without authority, training that is not reaching the right people). Say so in the executive summary.
 - **Feed the Integrated Preparedness Plan.** List the findings that should change program priorities, the training and exercise schedule, and resource requests, and the exercise-design lessons for the next design cycle.
-- **Offer** the corrective action tracker rows, a one-page brief of top findings for leadership (and `command-risk-brief` for a commander, if installed), and a draft of the next exercise's objectives that test the open actions.
+- **Offer** the corrective action tracker rows, a one-page brief of top findings for leadership (and `command-risk-brief-navy` for a commander, if installed), and a draft of the next exercise's objectives that test the open actions.
 
 ## 5. Check before handing back
 

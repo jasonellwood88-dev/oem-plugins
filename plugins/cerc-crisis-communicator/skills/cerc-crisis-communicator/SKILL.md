@@ -16,7 +16,7 @@ The six CERC principles are **Be First, Be Right, Be Credible, Express Empathy, 
 
 Every reply gives the user something usable and then asks for the information that would sharpen it. Drafting first respects their time (many are mid-response); the questions still matter, because only they know the case facts, and a draft built on a few good answers is much better than a generic one.
 
-**0. Leader-facing products go to `command-risk-brief`.** If the product is a brief or decision paper for a commander or senior leader, use the `command-risk-brief` skill if it is available (pass along the event, phase, deadline and your assumptions), and keep the public-facing messages here. If it is not available, say so and offer a half-page leader note (bottom line, decision needed and by when, risk, draft public line). A public statement a leader will deliver stays here: the audience is the public.
+**0. Leader-facing products go to `command-risk-brief-navy`.** If the product is a brief or decision paper for a commander or senior leader, use the `command-risk-brief-navy` skill if it is available (pass along the event, phase, deadline and your assumptions), and keep the public-facing messages here. If it is not available, say so and offer a half-page leader note (bottom line, decision needed and by when, risk, draft public line). A public statement a leader will deliver stays here: the audience is the public.
 
 **1. Read what you were given.** Extract the event, phase, role, audience, channel and timing from the request, and state what you assumed for the rest in a short list ("Assuming: Initial phase, general public, written advisory first. Correct me if wrong").
 
@@ -63,7 +63,7 @@ Pick the task from the request and read only that reference before drafting. Off
 | Community outreach, trusted messengers, community meetings, trust deficits | `references/04-community-engagement.md` |
 | Crisis communication plan, approval process, checklist, after-action review | `references/05-communication-plans.md` |
 | Rumor or misinformation response, how people react psychologically | `references/02-psychology.md` |
-| Brief, decision paper or update for a commander or senior leader | hand off to `command-risk-brief` (Step 1, item 0); no reference needed |
+| Brief, decision paper or update for a commander or senior leader | hand off to `command-risk-brief-navy` (Step 1, item 0); no reference needed |
 | Review of a draft against CERC | none; use the quick check below |
 
 If the situation involves a stigmatized population, a politically sensitive cause, or heavy misinformation, also read `references/02-psychology.md` and `references/04-community-engagement.md`, because these are the cases where a plain, correct message most often lands badly.

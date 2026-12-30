@@ -44,7 +44,7 @@ Keep the employer, insurer and family's expectations realistic too, within the l
 - Limits should reflect current capacity or an activity that risks harm, and should cover home as well as work.
 - **Limit rest and immobilization.** Deconditioning and bone loss begin within days. Early movement has not been linked to worse outcomes, and may speed return to work and reduce pain, swelling and stiffness.
 - **The exception is exposure disease.** For allergic occupational asthma or allergic contact dermatitis, eliminating the exposure is important. If the source cannot be found or controlled, consider medical removal.
-- **Treat the workplace as well**: identify the source, then control it in hierarchy order, with PPE as a supplement. A site visit may help (`ih-site-visit`). Lifting training alone has not been shown to prevent back pain.
+- **Treat the workplace as well**: identify the source, then control it in hierarchy order, with PPE as a supplement. A site visit may help (`ih-site-visit-navy`). Lifting training alone has not been shown to prevent back pain.
 - After return, check that limits are being followed and are neither too tight nor too loose.
 
 ## 5. Medication

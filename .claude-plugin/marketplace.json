@@ -1,15 +1,15 @@
 {
-  "name": "oem-plugins",
+  "name": "oem-plugins-navy",
   "owner": {
-    "name": "A-Napodano"
+    "name": "jasonellwood88-dev"
   },
   "metadata": {
-    "description": "Public health and command-briefing skills shared with co-residents for feedback."
+    "description": "Navy conversion of the OEM public health and command-briefing skills, forked from A-Napodano/oem-plugins."
   },
   "plugins": [
     {
-      "name": "field-epi-investigation",
-      "source": "./plugins/field-epi-investigation",
+      "name": "field-epi-investigation-navy",
+      "source": "./plugins/field-epi-investigation-navy",
       "description": "CDC-style 10-step field epidemiology outbreak investigation, with the Navy and Marine Corps reporting path (NDRSi, NEPMU) and the Armed Forces Reportable Medical Events list."
     },
     {
@@ -18,18 +18,18 @@
       "description": "Guides spokespersons and SMEs through public health crisis communication using the CDC CERC framework."
     },
     {
-      "name": "command-risk-brief",
-      "source": "./plugins/command-risk-brief",
+      "name": "command-risk-brief-navy",
+      "source": "./plugins/command-risk-brief-navy",
       "description": "Builds an SBAR decision/risk brief for a Navy commander as a spoken script, one-slide .pptx and/or a BLUF standard naval letter, with HPCON/FPCON recommendation."
     },
     {
-      "name": "ih-site-visit",
-      "source": "./plugins/ih-site-visit",
+      "name": "ih-site-visit-navy",
+      "source": "./plugins/ih-site-visit-navy",
       "description": "Navy industrial hygiene workplace surveys ashore and afloat: field data collection (Survey Mode) and an IH survey report .docx (Report Mode) following the Navy IH Field Operations Manual and OPNAV M-5100.23."
     },
     {
-      "name": "osha-standard-referencer",
-      "source": "./plugins/osha-standard-referencer",
+      "name": "osha-standard-referencer-navy",
+      "source": "./plugins/osha-standard-referencer-navy",
       "description": "Finds the OSHA standard, exposure limits (PEL/REL/TLV), medical surveillance and removal protections for a hazard or job task, with Navy and DoD rules, ashore and afloat, and a clinical translation."
     },
     {
@@ -48,8 +48,8 @@
       "description": "Interactive coach for the HSEEP exercise cycle (design, conduct, evaluation, improvement planning) for tabletop, drill, functional and full-scale exercises, with MSEL, EEG and AAR/IP templates."
     },
     {
-      "name": "exposure-assessment",
-      "source": "./plugins/exposure-assessment",
+      "name": "exposure-assessment-navy",
+      "source": "./plugins/exposure-assessment-navy",
       "description": "Navy occupational exposure assessment: SEGs, sampling strategy, comparison to limits you supply, DOEHRS-IH exposure ratings, biological monitoring planning."
     },
     {

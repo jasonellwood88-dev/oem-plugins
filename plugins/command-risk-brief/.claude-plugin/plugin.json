@@ -1,8 +1,0 @@
-{
-  "name": "command-risk-brief",
-  "version": "0.2.0",
-  "description": "SBAR risk/decision brief for Navy commanders: script, slide, and a BLUF standard naval letter, with HPCON/FPCON and the risk scale the command uses.",
-  "author": {
-    "name": "A-Napodano"
-  }
-}

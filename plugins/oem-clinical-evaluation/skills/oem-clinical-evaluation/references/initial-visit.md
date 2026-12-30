@@ -69,13 +69,13 @@ Open with an open-ended question and deal with the patient's own main concern, e
 **Musculoskeletal demands**, for each job
 - **Force first**: weights, grip or push effort, load shape, horizontal reach and vertical travel. ACOEM considers force the main occupational risk factor for both the arm and the low back.
 - Then frequency, duration, posture, static work, vibration, cold, tools and grips, using the hand as a hammer, lifting aids and rotation.
-- The ACGIH TLV for Hand Activity and the Strain Index (distal upper extremity) and the Revised NIOSH Lifting Equation (low back) are at least partly validated, and make good question frameworks. Quantifying them is a job for `exposure-assessment`.
+- The ACGIH TLV for Hand Activity and the Strain Index (distal upper extremity) and the Revised NIOSH Lifting Equation (low back) are at least partly validated, and make good question frameworks. Quantifying them is a job for `exposure-assessment-navy`.
 
 **Exposure records to request**
 - The **SDS** (the guideline uses the older term MSDS). Treat it as a starting point: manufacturers write it and quality varies. Poison control and standard toxicology texts can fill gaps.
 - Any IH survey: personal or area samples; peak or full-shift; what size fraction for dust; whether sampling matched the patient's usual conditions; and how results compare with the exposure limit.
 - Biological monitoring, where a valid test exists.
-- If data are missing and the question matters, request an IH survey (`ih-site-visit`, `exposure-assessment`).
+- If data are missing and the question matters, request an IH survey (`ih-site-visit-navy`, `exposure-assessment-navy`).
 
 ## 5. Early disability risk
 
@@ -122,7 +122,7 @@ The first-visit note often feeds the OSHA 301 report and the compensation report
 - "Light duty" or "take it easy" is too vague and prompts a call back. Say whether the worker can do all routine functions for a full shift.
 - **Choose treatment and limits on clinical grounds only, never to keep a case off the log.**
 
-`osha-standard-referencer` has the detail (`references/recordability-1904.md`), if installed.
+`osha-standard-referencer-navy` has the detail (`references/recordability-1904.md`), if installed.
 
 ## 10. First-visit note: minimum content
 

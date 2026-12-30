@@ -23,7 +23,7 @@ The method follows six ACOEM Practice Guidelines: *Work-Relatedness* (2018), *In
 - Templates: an evaluation report and a six-step causation worksheet.
 
 ## Works with
-`exposure-assessment` (exposure evidence and its quality), `osha-standard-referencer` (standards, surveillance, service overlay), `ih-site-visit` (seeing the job), `field-epi-investigation` (clusters), `rca`, `command-risk-brief`.
+`exposure-assessment-navy` (exposure evidence and its quality), `osha-standard-referencer-navy` (standards, surveillance, service overlay), `ih-site-visit-navy` (seeing the job), `field-epi-investigation-navy` (clusters), `rca`, `command-risk-brief-navy`.
 
 ## Limits
 - **Never enter identifiable patient information.** Use de-identified facts; add identifiers only in the final document outside the tool.

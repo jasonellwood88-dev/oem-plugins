@@ -48,7 +48,7 @@ For criteria specific to hearing loss, asthma, dermatitis and abnormal liver tes
 
 1. **Evidence of disease.** What is the diagnosis, and how certain is it? Does it meet an accepted case definition?
 2. **Epidemiology.** Does good epidemiological evidence link this condition to this kind of work or exposure?
-3. **Evidence of individual exposure.** Is there objective evidence that this worker's exposure matched the frequency, intensity, duration and timing linked to the disease? Rank the exposure evidence (see `exposure-assessment`, `references/acoem-work-relatedness.md`, if installed): personal measurements are best; job title or employer alone is weakest.
+3. **Evidence of individual exposure.** Is there objective evidence that this worker's exposure matched the frequency, intensity, duration and timing linked to the disease? Rank the exposure evidence (see `exposure-assessment-navy`, `references/acoem-work-relatedness.md`, if installed): personal measurements are best; job title or employer alone is weakest.
 4. **Other relevant factors.** Personal, medical, avocational, second-job and family factors (for example, pregnancy, obesity, diabetes, hobbies).
 5. **Validity of testimony.** Are the sources and opinions reliable and qualified? Do collateral sources (exposure data, coworker or supervisor accounts, records) confirm or contradict them?
 6. **Conclusion.** Combine the five steps into a reasoned conclusion.
@@ -104,7 +104,7 @@ Also ask about: how active the person was, what they could not do, and what symp
 
 ## 10. Clusters
 
-Several similar cases at one site raise the probability of a work cause, but common conditions (low back pain, asthma, carpal tunnel syndrome) cluster through case-finding, and mass psychogenic illness can produce nonspecific complaints. Do not ignore a cluster. Calculate an attack rate (cases ÷ workers at risk) and compare it with an unexposed group. A very unusual disease with a known agent needs no attack rate to raise concern. Hand off to `field-epi-investigation` for a formal review.
+Several similar cases at one site raise the probability of a work cause, but common conditions (low back pain, asthma, carpal tunnel syndrome) cluster through case-finding, and mass psychogenic illness can produce nonspecific complaints. Do not ignore a cluster. Calculate an attack rate (cases ÷ workers at risk) and compare it with an unexposed group. A very unusual disease with a known agent needs no attack rate to raise concern. Hand off to `field-epi-investigation-navy` for a formal review.
 
 ## 11. After the determination
 

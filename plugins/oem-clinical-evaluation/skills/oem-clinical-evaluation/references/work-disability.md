@@ -119,4 +119,4 @@ ACOEM notes the barriers: little clinician training in disability prevention, to
 
 ## 11. Service-member notes (not from ACOEM)
 
-For uniformed members, duty status, limited duty and disability evaluation follow service regulations, not ADA. Use the service overlay in `osha-standard-referencer` (if installed) and the user's command policy. The principles above (function-based goals, early modified duty, avoiding iatrogenic disability, BICEPS) still apply clinically.
+For uniformed members, duty status, limited duty and disability evaluation follow service regulations, not ADA. Use the service overlay in `osha-standard-referencer-navy` (if installed) and the user's command policy. The principles above (function-based goals, early modified duty, avoiding iatrogenic disability, BICEPS) still apply clinically.
