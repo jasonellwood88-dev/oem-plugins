@@ -7,7 +7,7 @@ Ten Claude Code plugins shared for feedback.
 | `field-epi-investigation` | CDC-style 10-step outbreak investigation with scripts for line lists, epi curves, attack rates, ORs, contact tracing. |
 | `cerc-crisis-communicator` | Crisis communication coaching using the CDC CERC framework. |
 | `command-risk-brief` | SBAR risk brief for a commander: timed script, one-slide pptx, AR 25-50 BLUF memo, HPCON/FPCON recommendation. |
-| `ih-site-visit` | Army industrial hygiene survey walk-through and IH survey report (.docx). |
+| `ih-site-visit` | Navy industrial hygiene survey walk-through, ashore or afloat, and IH survey report (.docx). |
 | `exposure-assessment` | Navy exposure assessment: similar exposure groups, sampling, comparison to limits you supply, DOEHRS-IH exposure ratings, biological monitoring. |
 | `osha-standard-referencer` | Which OSHA standard, exposure limit and medical surveillance applies, with Navy and DoD rules for ashore and afloat. |
 | `rca` | Guided root cause analysis with a toolkit of methods. |

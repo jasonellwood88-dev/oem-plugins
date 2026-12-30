@@ -1,6 +1,6 @@
 # Army → Navy conversion inventory
 
-Status: **osha-standard-referencer and exposure-assessment converted; the other skills not yet.**
+Status: **osha-standard-referencer, exposure-assessment and ih-site-visit converted; command-risk-brief and field-epi-investigation not yet.**
 Scope: the nine original plugins in this fork (the later oem-clinical-evaluation plugin has no Army citations). Search covered every `.md`, `.py`, `.json` and `.csv` file.
 
 Section 2 combines two kinds of evidence. **Read** = checked in a copy of the document you supplied on 30 December 2026 (page numbers are PDF pages). **Found** = seen only in search results the same day, because the Navy's websites refused automated access; read the document before a skill cites a paragraph or limit from it.
@@ -11,7 +11,7 @@ Section 2 combines two kinds of evidence. **Read** = checked in a copy of the do
 
 | Skill | Army-specific load | What changes |
 |---|---|---|
-| **ih-site-visit** | Heavy (~70 refs across SKILL.md, report-template, hazard-prompts, rac-tables) | Built on DA Pam 40-503 end to end: OEL hierarchy, RAC tables (App E), shop priority codes (App D), survey frequency, USAPHC report format. Needs a rewrite around OPNAV M-5100.23, OPNAVINST 5100.19F and the IH Field Operations Manual (NMCFHPC M-6290.91), plus new shipboard hazard prompts. |
+| **ih-site-visit** | *Done, 30 Dec 2026, version 0.2.0.* | Rewritten on IHFOM Ch. 2 and App. 2-A to 2-E plus OPNAV M-5100.23. `rac-tables.md` deleted and replaced by `risk-rating.md`; report template rebuilt on App. 2-A; shipboard and corrosion control hazard prompts added. |
 | **osha-standard-referencer** | Heavy (`army-overlay.md` 43 refs, SKILL.md 18) | Replace `army-overlay.md` with a `navy-overlay.md`; Level 3 of the workflow points to it. Add the ashore/afloat split and the Medical Surveillance Matrix. |
 | **command-risk-brief** | Moderate, but includes code and a Word template | AR 25-50 memo → SECNAV M-5216.5 (naval letter / memorandum). Needs a new `.dotx` template and changes to `scripts/build_memo.py` (it hard-codes "Department of the Army" and AR 25-50 paragraph rules). HPCON/FPCON are DoD-wide and stay. |
 | **exposure-assessment** | *Done, 30 Dec 2026, version 0.2.0.* | Rebuilt on IHFOM Ch. 3 and 4. New `navy-exposure-strategy.md`; EER 1 to 5 in place of AIHA 0 to 4; script rewritten. The DCPH-A guide is kept as a secondary source, with the IHFOM governing. |
@@ -238,7 +238,13 @@ DOEHRS-IH, DRSi, AFRME (Armed Forces Reportable Medical Events), HPCON (DoDI 620
 
 1. **Done, 30 Dec 2026:** osha-standard-referencer, version 0.2.0. `navy-overlay.md` replaces `army-overlay.md`. The plugin validates, but it has not been tried on a real question. The six documents first left out (MANMED Ch. 15, P-5055, P-5010-3, 6224.8D, DoDI 6055.12, M-5102.1) were added the same day.
 2. **Done, 30 Dec 2026:** exposure-assessment, version 0.2.0. New `references/navy-exposure-strategy.md`; `interpretation.md` and `seg-and-sampling.md` rewritten to IHFOM Ch. 3 and 4; `exposure_stats.py` rewritten (EER 1 to 5, non-detects always divided by the square root of 2, MVUE arithmetic mean, exceedance fraction with a 95% upper confidence limit, lognormality and trend checks, plus new `priority`, `noise` and `pumpcheck` subcommands). Validated, and the arithmetic was checked against simulated lognormal data; not yet tried on a real question through the skill itself.
-3. ih-site-visit (largest).
+3. **Done, 30 Dec 2026:** ih-site-visit, version 0.2.0. `references/rac-tables.md` is gone, replaced by `references/risk-rating.md` (health risk rating from IHFOM Ch. 4 for health hazards; the DoD RAC from DoDI 6055.01, which the safety office owns, for safety deficiencies; shop priorities and command hazard categories; report timeliness). `report-template.md` rebuilt on IHFOM App. 2-A's seven elements with the required and recommended appendices. `SKILL.md` rewritten: Navy survey types, significant-hazard screen, special notations, the OEL hierarchy with required-versus-recommended and the 95th-percentile surveillance rule, afloat differences, and the scope limits (biological safety cabinets, environmental sources, job-certification exams). `hazard-prompts.md` regeared, with new shipboard machinery space and corrosion control profiles.
+
+   Findings worth keeping from this conversion:
+   - The Army "safety and ergonomic RAC" matrix in the old skill **is** the DoD matrix from DoDI 6055.01, so it carried over unchanged. Only the health RAC points system (HHSC x IPC) was Army-specific, and the Navy has no equivalent: the IHFOM health risk rating replaces it.
+   - Navy shop priorities are annual / 2 years (3 afloat) / **4 years**, against the Army's annual / 2 / 3. Different top end, same priority numbers.
+   - The Navy sets no abatement deadline by RAC number. What exists is the OPNAV 5100/12 deficiency notice for RAC 1-3, Section B returned within 30 days, and a formal abatement plan where correction needs longer. The old skill's 30/90/180-day ladder by RAC was Army and is gone.
+   - A hazard keeps its original RAC throughout abatement: not lowered for interim controls, not raised for attention.
 4. command-risk-brief (needs the memo template and script change).
 5. field-epi-investigation notes.
 6. Rename plugins, update `marketplace.json` and READMEs, install your fork alongside the Army one.
