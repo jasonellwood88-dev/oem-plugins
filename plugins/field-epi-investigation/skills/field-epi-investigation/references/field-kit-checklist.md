@@ -21,7 +21,7 @@ The general checklist is in `steps-1-5.md` (Step 1). Use this file to adapt it. 
 - [ ] Installation public health or preventive medicine; the medical treatment facility's infection control; the installation commander's staff officer for the response.
 - [ ] Reporting route and account: DRSi for Armed Forces Reportable Medical Events (see `reportable-conditions.md`, section 3). The AFRME definitions on file are in `afrme-case-definitions.md`.
 - [ ] Higher public health support: the help line printed in the AFRME document (Defense Centers for Public Health, Aberdeen) and the disease's Communicable Disease Toolkit sheet (`communicable-disease-toolkit/`), which lists notification contacts and case-investigation forms.
-- [ ] Records: contact tracing records are handled under the Privacy Act system of records the Army toolkit cites; ask public health which rules apply to this unit.
+- [ ] Records: contact tracing records sit under a Privacy Act system of records (the Army toolkit names the Army one; the Navy equivalent comes through BUMED). Ask the supporting NEPMU or command public health which system of records and which rules apply here before you collect names.
 - [ ] Who must be told through the chain of command, and when. For hazards like food, water, or a vendor, the veterinary or food-protection service and the dining facility manager.
 - [ ] If civilians and service members are both affected: both reporting routes apply until the authorities say otherwise (see `reporting-checklist.md`).
 

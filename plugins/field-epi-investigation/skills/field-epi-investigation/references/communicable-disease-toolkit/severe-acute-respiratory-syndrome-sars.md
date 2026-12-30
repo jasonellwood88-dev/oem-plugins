@@ -373,6 +373,7 @@ Severe Acute Respiratory Syndrome (SARS)
  Outbreak investigations must be reported immediately to DRSi through the outbreak module.
  POC: ____________________
  Army Disease Reporting System internet (ADRSi) link: https://drsi.health.mil/ADRSi
+> **Navy note (added here, not part of the toolkit):** ADRSi is the *Army* portal. Navy and Marine Corps reportable medical events go to **NDRSi**, https://drsi.health.mil/NDRSi, per the BUMEDINST 6220.12 series and NMCFHPC-TM 6220.12. If connectivity is limited, report through the nearest NAVENPVNTMEDU (NEPMU). See `../reportable-conditions.md` section 4.
  (______) - ______ - ________
  DEMOGRAPHICS
  NAME: (Last)______________________________ (First)__________________________ (MI)_______ PARENT/GUARDIAN: ________________

@@ -308,6 +308,7 @@ Tularemia
  Tularemia
  Reported to health dept?
  https://drsi.health.mil/ADRSi
+> **Navy note (added here, not part of the toolkit):** ADRSi is the *Army* portal. Navy and Marine Corps reportable medical events go to **NDRSi**, https://drsi.health.mil/NDRSi, per the BUMEDINST 6220.12 series and NMCFHPC-TM 6220.12. If connectivity is limited, report through the nearest NAVENPVNTMEDU (NEPMU). See `../reportable-conditions.md` section 4.
  POC: ____________________
  Please see the 2022 Armed Forces Reportable Medical Events Guidelines and Case Definitions for reference.
  Outbreak investigations must be reported immediately to DRSi through the outbreak module.
@@ -913,6 +914,8 @@ Tularemia
  Age (in years, or in months for pediatric cases, as needed)
  Sex (male (M), female (F), non-binary (X))
  Occupation (job series (MOS for Army Enlisted; AOC for Army Officer))
+
+> **Navy note (added here, not part of the toolkit):** for Navy personnel record rating and NEC for enlisted members and designator for officers; for Marines, MOS. Record the ship, squadron or unit and the work centre as well: in the Navy these are what tie a case to a shared exposure.
  Place of occupation/unit/school/childcare facility
  For further information, contact DRSi and Reportable Medical Event Help Desk:
  DSN: 867-2377, COMM: 410-417-2377
@@ -1178,5 +1181,8 @@ Tularemia
  26. HEMORRHAGIC FEVER, VIRAL 52. Rift Valley Fever Appr
  For questions, please contact: dha.apg.Pub-Health-A.mbx.disease-epidemiologyprogram13@health.mil *Note: See Lead Poisoning, Pediatric reporting guidance
  Link to DRSi: https://drsi.health.mil/adrsi/ https://www.health.mil/Military-Health-Topics/Health-
+> **Navy note (added here, not part of the toolkit):** ADRSi is the *Army* portal. Navy and Marine Corps reportable medical events go to **NDRSi**, https://drsi.health.mil/NDRSi, per the BUMEDINST 6220.12 series and NMCFHPC-TM 6220.12. If connectivity is limited, report through the nearest NAVENPVNTMEDU (NEPMU). See `../reportable-conditions.md` section 4.
  DRSi Resources: https://phc.amedd.army.mil/topics/healthsurv/de/Pages/DRSiResources.aspx Readiness/AFHSD/Reports-and-Publications
+
+> **Navy note (added here, not part of the toolkit):** that resource page is Army Public Health's. Navy guidance on medical surveillance and reporting is the BUMEDINST 6220.12 series with NMCFHPC-TM 6220.12; ask the supporting NEPMU for the current reporting instructions.
 ```

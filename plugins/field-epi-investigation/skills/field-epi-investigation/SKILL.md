@@ -7,8 +7,9 @@ description: >
   (Poisson test) even if "field epi" isn't said. Also covers importing or cleaning a line list,
   classifying cases as confirmed/probable/suspect, case-control sample size and questionnaires,
   contact tracing (infectious periods, monitoring dates), GIS spot maps, CDC case definitions,
-  reportable conditions (CDC, Maryland, military) and who to notify, resuming from a saved
-  state file, and status reports for collaborators or leadership.
+  reportable conditions (CDC, state, and the Armed Forces Reportable Medical Events list) and who
+  to notify, including the Navy and Marine Corps path through NDRSi and the supporting NEPMU,
+  resuming from a saved state file, and status reports for collaborators or leadership.
 ---
 
 # Field Epidemiology: 10-Step Investigation Framework
@@ -197,7 +198,7 @@ Use these instead of computing by hand, and read each script's header for option
 
 ## Contact Tracing
 
-When the user needs to find, notify or monitor exposed people (usually Steps 6 and 9), read `references/contact-tracing.md` and use `scripts/contact_tracing.py` for the dates. Its disease values come from `references/disease-parameters.csv`; for diseases marked "not on file" ask the user for the current guidance and don't supply values from memory. Report the "Monitoring basis" with any monitoring end date: for most diseases it is the maximum incubation period, not a CDC-stated quarantine length. The schedule output prints this basis for each disease; read it out. COVID-19's 14 days come from a May 2021 Army toolkit and are outdated: give the lookback and contact definition on file, say the quarantine and isolation figures are not on file, and send the user to their health department or installation public health for current numbers rather than supplying them from memory, and TB's 70 days is a repeat-test date, not a quarantine. PEP deadlines count from last exposure unless the PEP note says otherwise (rabies HRIG is day 7 of the vaccine series). The health department decides contact definitions, quarantine and prophylaxis; the assistant organizes and calculates.
+When the user needs to find, notify or monitor exposed people (usually Steps 6 and 9), read `references/contact-tracing.md` and use `scripts/contact_tracing.py` for the dates. Its disease values come from `references/disease-parameters.csv`; for diseases marked "not on file" ask the user for the current guidance and don't supply values from memory. Report the "Monitoring basis" with any monitoring end date: for most diseases it is the maximum incubation period, not a CDC-stated quarantine length. The schedule output prints this basis for each disease; read it out. COVID-19's 14 days come from a May 2021 Army Public Health toolkit — another service's, and outdated: give the lookback and contact definition on file, say the quarantine and isolation figures are not on file, and send the user to their health department or installation public health for current numbers rather than supplying them from memory, and TB's 70 days is a repeat-test date, not a quarantine. PEP deadlines count from last exposure unless the PEP note says otherwise (rabies HRIG is day 7 of the vaccine series). The health department decides contact definitions, quarantine and prophylaxis; the assistant organizes and calculates.
 
 ---
 

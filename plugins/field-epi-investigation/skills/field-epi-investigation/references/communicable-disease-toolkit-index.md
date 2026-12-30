@@ -1,5 +1,7 @@
 # Communicable Disease Toolkit: index
 
+> **Navy note on these sheets.** They are transcribed from the toolkit as published, including its Army-specific items, so the text stays faithful to the source. Where a sheet names something Army-specific, a **"Navy note"** has been inserted beside it rather than altering the sheet. The one that matters most: every sheet links **ADRSi**, the Army reporting instance. Navy and Marine Corps events go to **NDRSi**, https://drsi.health.mil/NDRSi — see `reportable-conditions.md` section 4.
+
 Source: *Communicable Disease Toolkit*, May 2024 (edition per the user), abridged to the sheets the user selected. Each sheet is a short Public Health Reference Sheet with incubation, transmission, diagnosis, treatment, prevention and public health considerations from the armed forces perspective, and a case investigation form. The sheets cite Heymann (ed.), *Control of Communicable Diseases Manual*, 21st ed., 2022.
 
 Sheets not in the abridged PDF: mumps, rubella, varicella, mpox, seasonal influenza, shigellosis, syphilis. Use the CDC values in `disease-parameters.csv` for those.

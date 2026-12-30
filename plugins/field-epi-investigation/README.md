@@ -8,13 +8,14 @@ Walks an outbreak investigation through the 10-step sequence from the CDC Field 
 - "We have 14 GI cases after a unit dinner. Help me start an investigation."
 - "Here is my line list (CSV). Clean it, classify cases, and draw an epi curve."
 - "Is 9 cases of legionellosis this month more than expected given the last 5 years?"
-- "Who do I have to notify for a confirmed measles case in Maryland, and how fast?"
+- "Who do I have to notify for a confirmed measles case aboard ship, and how fast?"
 - "Draft a preliminary report for leadership."
 
 ## What's inside
 - Step-by-step guidance, output templates, and a case-control and cohort study aid.
 - Python scripts for attack rates, odds ratios, Poisson outbreak detection, line-list cleaning, contact tracing dates and GIS spot maps.
 - References: CDC case definitions (the index dates each edition), Armed Forces Reportable Medical Events definitions, the Communicable Disease Toolkit sheets, and civilian and military reportable-condition lists.
+- Navy version: the reporting path (BUMEDINST 6220.12 series, NDRSi, the supporting NEPMU, the separate Naval Safety Command report for heat and cold injuries) is in `references/reportable-conditions.md` section 4. The toolkit sheets are transcribed as published and link the **Army** ADRSi portal; a "Navy note" sits beside each one pointing to NDRSi. The state list bundled is Maryland, from the original author — say which jurisdiction applies to you.
 
 ## Requirements
 - Core scripts use only the Python standard library.

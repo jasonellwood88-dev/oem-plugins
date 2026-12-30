@@ -10,7 +10,7 @@
     {
       "name": "field-epi-investigation",
       "source": "./plugins/field-epi-investigation",
-      "description": "CDC-style 10-step field epidemiology outbreak investigation: case definitions, line lists, epi curves, attack rates, odds ratios, contact tracing."
+      "description": "CDC-style 10-step field epidemiology outbreak investigation, with the Navy and Marine Corps reporting path (NDRSi, NEPMU) and the Armed Forces Reportable Medical Events list."
     },
     {
       "name": "cerc-crisis-communicator",

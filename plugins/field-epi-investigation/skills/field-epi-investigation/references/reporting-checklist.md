@@ -19,9 +19,12 @@ Use with `reportable-conditions.md` (what is reportable, how fast, to whom). Tim
 ## C. Military checklist
 
 - [ ] Report AFRME conditions through DRSi as a Medical Event Report (see `reportable-conditions.md`, section 3); immediate conditions are reported immediately, then updated as results arrive.
-- [ ] Notify installation public health or preventive medicine, the medical treatment facility, and the chain of command as their procedures require.
+- [ ] Notify installation public health or preventive medicine, the medical treatment facility, and the chain of command as their procedures require. **Navy and Marine Corps:** report in DRSi/NDRSi per the BUMEDINST 6220.12 series, and bring in the supporting **NEPMU** — early for anything beyond one routine case, and as the reporting route itself where connectivity is limited. See `reportable-conditions.md` section 4.
+- [ ] **Not ADRSi.** Several Communicable Disease Toolkit sheets link the Army instance; Navy and Marine Corps events go to https://drsi.health.mil/NDRSi .
+- [ ] **Heat, cold or other mishap involved?** A simultaneous report to Naval Safety Command through RMI SIR is a separate duty (OPNAV M-5102.1, or MCO 5100.29C Vol 9 for the Marine Corps).
+- [ ] **Deployability status** updated in the health record where the condition affects it (for active TB, category 3 under BUMEDINST 1300.6).
 - [ ] Required data elements for the condition: see the "critical reporting elements" in `afrme-case-definitions.md` for that condition.
-- [ ] Contact-tracing records and line lists: handle under the rules the unit's public health gives (Privacy Act system of records for contact tracing is named in the Army toolkit).
+- [ ] Contact-tracing records and line lists: handle under the rules the unit's public health gives (the Army toolkit names the Army Privacy Act system of records; ask which one applies here).
 - [ ] If the condition has an AFRME definition that differs from CDC's (footnote 2 in the list), classify with the AFRME definition for the DRSi report.
 
 ## D. When both apply (civilian cases and service members, or an installation inside a state)

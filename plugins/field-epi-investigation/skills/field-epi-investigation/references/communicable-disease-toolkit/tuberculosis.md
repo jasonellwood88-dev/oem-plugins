@@ -193,6 +193,8 @@ Tuberculosis
  o Document evidence of drug resistance.
  • Army’s TB Surveillance and Control Program can be found at
  https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/ARN22182_P40_11_FINAL.pdf.
+
+> **Navy note (added here, not part of the toolkit):** the Navy's TB programme is **BUMEDINST 6224.8D** with **NMCFHPC M-6224, Tuberculosis Control Guide for the U.S. Navy Fleet** (November 2025, NOTAL), not DA Pam 40-11. Under 6224.8D: report cases per the BUMEDINST 6220.12 series; cases in active duty members, and cases linked to a high-risk exposure setting such as a ship, training centre or day care, report to the **nearest NEPMU**; file the **TB contact investigation report in DRSi** (or through the NEPMU where internet access is limited) when the investigation closes; and set the case's deployability category to 3 (temporarily non-deployable) in the electronic health record until the criteria in BUMEDINST 1300.6 are met.
  • Marine and Navy’s TB Prevention and Control program can be found at
  https://www.med.navy.mil/Navy-and-Marine-Corps-Force-Health-Protection-
  Command/Preventive-Medicine/Program-and-Policy-Support/Tuberculosis-Prevention-and-
@@ -417,6 +419,7 @@ Tuberculosis
  Tuberculosis
  Reported to health dept?
  https://drsi.health.mil/ADRSi
+> **Navy note (added here, not part of the toolkit):** ADRSi is the *Army* portal. Navy and Marine Corps reportable medical events go to **NDRSi**, https://drsi.health.mil/NDRSi, per the BUMEDINST 6220.12 series and NMCFHPC-TM 6220.12. If connectivity is limited, report through the nearest NAVENPVNTMEDU (NEPMU). See `../reportable-conditions.md` section 4.
  POC: ____________________
  Please see the 2022 Armed Forces Reportable Medical Events Guidelines and Case Definitions for reference.
  Outbreak investigations must be reported immediately to DRSi through the outbreak module.

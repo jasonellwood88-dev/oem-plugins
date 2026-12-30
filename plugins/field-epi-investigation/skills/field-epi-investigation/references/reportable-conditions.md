@@ -2,7 +2,24 @@
 
 Reporting duties come from the law of the jurisdiction where the case is diagnosed or lives, not from CDC. Before telling a user what must be reported, by when and to whom, find out which jurisdiction applies (state, military installation, or both) and tell them to confirm with the health department, because these lists change. Treat this file as a lookup, not legal advice.
 
-Contents: [1. CDC national](#1-cdc-nationally-notifiable-conditions) · [2. Maryland](#2-maryland) · [3. Armed Forces Reportable Medical Events (military)](#3-defense-health-agency-armed-forces-reportable-medical-events-military)
+Contents: [1. CDC national](#1-cdc-nationally-notifiable-conditions) · [2. Maryland](#2-maryland) · [3. Armed Forces Reportable Medical Events (military)](#3-defense-health-agency-armed-forces-reportable-medical-events-military) · [4. Navy and Marine Corps reporting path](#4-navy-and-marine-corps-reporting-path)
+
+**Start at section 4 for a Navy or Marine Corps case**, then use section 3 for what is reportable and section 1 or 2 for the civilian duty. Section 2 is Maryland because the original author worked there; it is kept as a worked example of a state list. **Ask the user which state or jurisdiction applies** and do not assume Maryland governs — the duty follows where the case is diagnosed or lives.
+
+## 4. Navy and Marine Corps reporting path
+
+Sources: BUMEDINST 6224.8D (TB, which cites BUMEDINST 6220.12D) and NAVMED P-5010-3 (Manual of Naval Preventive Medicine, Chapter 3, Rev. 2023, which cites BUMEDINST 6220.12C and NMCPHC-TM 6220.12). The instruction has moved from C to D between those two documents, so **confirm the current letter** before citing it.
+
+- **The reporting instruction** is the **BUMEDINST 6220.12 series, Medical Surveillance and Notifiable Event Reporting**, with the technical manual **NMCFHPC-TM 6220.12** (written NMCPHC-TM in older sources, before the command was renamed to Navy and Marine Corps Force Health Protection Command).
+- **The system is DRSi**, at https://drsi.health.mil/ . The Navy instance is **NDRSi**, https://drsi.health.mil/NDRSi . Several sheets in the Communicable Disease Toolkit link **ADRSi**, which is the **Army** instance — do not use it for a Navy or Marine Corps case.
+- **When connectivity is limited** — afloat, deployed, or a remote site — report through the **nearest NAVENPVNTMEDU (Navy Environmental and Preventive Medicine Unit, NEPMU)** instead of waiting for DRSi access. The TB instruction states this explicitly for contact investigation reports, and NEPMUs are the Navy's standing preventive medicine and field epidemiology asset.
+- **The NEPMU is also who you call for help.** They provide preventive medicine guidance for contact tracing and targeted testing, and cases in active duty members or tied to a high-risk exposure setting (ship, training centre, day care) are reported to the nearest NEPMU as well as in DRSi. For anything beyond a single routine case, involve them early rather than at the end.
+- **An outbreak or disease cluster is an immediately reportable event in its own right** (AFRME row 47), so it is reported whether or not the underlying condition is on the list.
+- **A second report to the safety side, for injuries.** Heat and cold stress injuries go to DRSi *and simultaneously* to **Naval Safety Command** per **OPNAV M-5102.1** (Navy) or **MCO 5100.29C Vol 9** (Marine Corps), submitted through **Risk Management Information — Streamlined Incident Reporting (RMI SIR)**. If the investigation involves heat, cold or any other reportable mishap, ask whether the safety report has been filed; it is a separate duty from the medical one and is easy to miss.
+- **Deployability.** A case may carry a deployability consequence recorded in the health record — for active TB, category 3 (temporarily non-deployable) under BUMEDINST 1300.6 until the instruction's criteria are met. Ask whether the member's deployability status has been updated; it is part of closing the case, not an afterthought.
+- **Chain of command.** Medical reporting does not substitute for telling the command. The CO, the ISIC and the type commander or fleet surgeon have their own information needs, and a brief for them is what `command-risk-brief` builds.
+
+Confirm all of this with the supporting NEPMU and the current instruction: reporting rules and system URLs change, and this file is a lookup rather than authority.
 
 ## 1. CDC nationally notifiable conditions
 

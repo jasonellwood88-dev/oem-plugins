@@ -336,6 +336,7 @@ Escherichia coli, Shiga Toxin producing (STEC)
  Reported to health dept?
  Cryptosporidium Shiga-toxin producing E. coli
  https://drsi.health.mil/ADRSi
+> **Navy note (added here, not part of the toolkit):** ADRSi is the *Army* portal. Navy and Marine Corps reportable medical events go to **NDRSi**, https://drsi.health.mil/NDRSi, per the BUMEDINST 6220.12 series and NMCFHPC-TM 6220.12. If connectivity is limited, report through the nearest NAVENPVNTMEDU (NEPMU). See `../reportable-conditions.md` section 4.
  POC: ____________________
  Norovirus Shigella
  (______) - ______ - ________

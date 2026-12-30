@@ -4,7 +4,7 @@ Ten Claude Code plugins shared for feedback.
 
 | Plugin | What it does |
 |---|---|
-| `field-epi-investigation` | CDC-style 10-step outbreak investigation with scripts for line lists, epi curves, attack rates, ORs, contact tracing. |
+| `field-epi-investigation` | CDC-style 10-step outbreak investigation with scripts for line lists, epi curves, attack rates, ORs, contact tracing; Navy reporting through NDRSi and the NEPMU. |
 | `cerc-crisis-communicator` | Crisis communication coaching using the CDC CERC framework. |
 | `command-risk-brief` | SBAR risk brief for a Navy commander: timed script, one-slide pptx, BLUF naval letter, HPCON/FPCON recommendation. |
 | `ih-site-visit` | Navy industrial hygiene survey walk-through, ashore or afloat, and IH survey report (.docx). |

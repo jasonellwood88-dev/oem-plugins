@@ -341,6 +341,7 @@ COVID-19 Associated Hospitalization and Death (SARS coronavirus-2)
  Please see the 2022 Armed Forces Reportable Medical Events Guidelines and Case Definitions for reference.
  POC: ____________________
  Outbreak investigations must be reported immediately to DRSi through the outbreak module at https://drsi.health.mil/ADRSi
+> **Navy note (added here, not part of the toolkit):** ADRSi is the *Army* portal. Navy and Marine Corps reportable medical events go to **NDRSi**, https://drsi.health.mil/NDRSi, per the BUMEDINST 6220.12 series and NMCFHPC-TM 6220.12. If connectivity is limited, report through the nearest NAVENPVNTMEDU (NEPMU). See `../reportable-conditions.md` section 4.
  (______) - ______ - ________
  DEMOGRAPHICS
  NAME: (Last)______________________________ (First)__________________________ (MI)_______ PARENT/GUARDIAN: ________________
